@@ -27,3 +27,9 @@ Pros: Having a Hangouts meeting created by a Googler opens up more features. Con
 STATUS (**PASSED**/FAILED/PENDING/POSTPONED)
 
 DECIDED DATE 2019 JUL 31
+
+----------------------------------------------------------
+| Raised     | Motion | Status  | Comments |
+| :--------- | :----- | :------ | :------- |
+| YYYY-MM-DD | [Title](https://link.to.email) | [Passed](https://link.to.email)/ [Failed](https://link.to.email)/ Pending/Postponed YYYY-MM-DD | Comments (Optional)
+| 2019-08-31 | [Upgrade to the Google-internal version of Hangouts](https://lists.osgeo.org/pipermail/seasonofdocs/2019-July/000535.html) | [Passed](https://lists.osgeo.org/pipermail/seasonofdocs/2019-July/000552.html) 2019-08-31 | Pros: Having a Hangouts meeting created by a Googler opens up more features. Cons: must be created by a Googler. Zoom may be an alternative in the future. 
