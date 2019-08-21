@@ -8,11 +8,11 @@
 ----------------------------------------------------------
 | Raised     | Motion | Status  | Comments |
 | :--------- | :----- | :------ | :------- |
-| 2019-08-19 | [Create multiple language templates](https://link.to.email) | *Pending* | create a directory structure (/docs/en, /docs/fr) to make it easier to translate docs in future or provide language variants
+| 2019-08-19 | [Create multiple language templates](https://lists.osgeo.org/pipermail/seasonofdocs/2019-August/000672.html) | *Pending* | create a directory structure (/docs/en, /docs/fr) to make it easier to translate docs in future or provide language variants
 ----------------------------------------------------------
 | Raised     | Motion | Status  | Comments |
 | :--------- | :----- | :------ | :------- |
-| 2019-08-12 | [Suggest Trello as a tool for task management](https://link.to.email) | Pending | Task management is getting complicated. Can we use Trello? If we do we probably need a small number of Trello admins.
+| 2019-08-12 | [Suggest Trello as a tool for task management](https://lists.osgeo.org/pipermail/seasonofdocs/2019-August/000586.html) | Pending | Task management is getting complicated. Can we use Trello? If we do we probably need a small number of Trello admins.
 ----------------------------------------------------------
 | Raised     | Motion | Status  | Comments |
 | :--------- | :----- | :------ | :------- |
