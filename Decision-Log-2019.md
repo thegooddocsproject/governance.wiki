@@ -15,4 +15,4 @@
 | 2019-08-12 | [Suggest Trello as a tool for task management](https://link.to.email) | Pending | Task management is getting complicated. Can we use Trello? If we do we probably need a small number of Trello admins.
 ----------------------------------------------------------
 | Raised     | Motion | Status  | Comments |
-| 2019-08-31 | [Upgrade to the Google-internal version of Hangouts](https://lists.osgeo.org/pipermail/seasonofdocs/2019-July/000535.html) | [Passed](https://lists.osgeo.org/pipermail/seasonofdocs/2019-July/000552.html) 2019-08-31 | Pros: Having a Hangouts meeting created by a Googler opens up more features. Cons: must be created by a Googler. Zoom may be an alternative in the future. 
+| 2019-08-31 | [Upgrade to the Google-internal version of Hangouts](https://lists.osgeo.org/pipermail/seasonofdocs/2019-July/000535.html) | [Passed](https://lists.osgeo.org/pipermail/seasonofdocs/2019-July/000552.html) 2019-08-31 | Pros: Having a Hangouts meeting created by a Googler opens up more features. Cons: must be created by a Googler. Zoom may be an alternative in the future. |
