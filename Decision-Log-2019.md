@@ -3,7 +3,7 @@
 ----------------------------------------------------------
 | Raised     | Motion | Status  | Comments |
 | :--------- | :----- | :------ | :------- |
-| 2019-08-19 | [Create multiple language templates](https://link.to.email) | [Passed](https://link.to.email)/ [Failed](https://link.to.email)/ *Pending*/Postponed YYYY-MM-DD | create a directory structure (/docs/en, /docs/fr) to make it easier to translate docs in future or provide language variants
+| 2019-08-19 | [Create multiple language templates](https://link.to.email) | *Pending* | create a directory structure (/docs/en, /docs/fr) to make it easier to translate docs in future or provide language variants
 ----------------------------------------------------------
 2019 Aug 02
 
