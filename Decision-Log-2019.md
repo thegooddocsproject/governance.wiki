@@ -11,6 +11,7 @@
 |2019-07-31|[Set up a Docsy website for TGDP.](https://lists.osgeo.org/pipermail/seasonofdocs/2019-July/subject.html)|Passed||
 |2019-07-31|We need a logo|Passed||
 |2019-07-29|Stick with email voting for decision making for now.|Passed|Should we have a better system than email to vote? would love any method that would: 1. make sure information reaches the right people 2. they can upvote (just upvote or strongly), downvote (just downvote or strongly), or abstain while giving reasons/sharing notes. In the future, we may also wish for anonymous voting from a group or all members.|
+| 2019-07-21 | [Use Markdown for Templates](https://lists.osgeo.org/pipermail/seasonofdocs/2019-July/000421.html) | [Passed](https://lists.osgeo.org/pipermail/seasonofdocs/2019-July/000421.html) 2019-07-28 | The focus of our project is to create content rather than formats. We should pick an initial format to start with, with the long term goal of supporting multiple formats.
 |2019-07-28|[Set up a Contributor License Agreement](https://lists.osgeo.org/pipermail/seasonofdocs/2019-July/000533.html)|Pending||
 |2019-07-25|[I propose we purchase thegooddocsproject.org and .dev from Google domains, with Cameron covering the .org cost and Jo covering the .dev.](https://lists.osgeo.org/pipermail/seasonofdocs/2019-July/000526.html)|Passed 2019-07-31||
 |2019-07-24|[Cameron as chair of Project Steering Committee](https://lists.osgeo.org/pipermail/seasonofdocs/2019-July/000553.html)|Passed 2019-07-31||
