@@ -48,4 +48,5 @@ Diverse contributions encourage. We hope to cover:
 *   Jared Morgan, Senior Technical Writer at Squiz
 *   Erin McKean, Docs Advocacy Program Manager at Google
 *   Felicity Brand (attending remotely), Technical Writer for Google Season of Docs
+*   Sanket Totewar, Technical Writer and a few more things
 *   [Others ](https://github.com/thegooddocsproject/governance/blob/master/ProjectSteeringCommittee.md)from TheGoodDocsProject
