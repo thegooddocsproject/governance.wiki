@@ -18,17 +18,12 @@ Diverse contributions encourage. We hope to cover:
 
 **Schedule:**
 
-5 min: Introduction.
-
-30 min: Break out into groups brainstorming topic.
-
-15 min: groups present back to everyone.
-
-30 min: Break out2.
-
-15 min: Groups present2.
-
-5 min: wrapup and thanks
+* 5 min: Introduction.
+* 30 min: Break out into groups brainstorming topic.
+* 15 min: groups present back to everyone.
+* 30 min: Break out2.
+* 15 min: Groups present2.
+* 5 min: wrapup and thanks
 
 **Logistics:**
 
