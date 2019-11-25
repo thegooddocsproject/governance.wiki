@@ -1,10 +1,17 @@
+* Date: 2019-11-25
 * Blog post: http://cameronshorter.blogspot.com/2019/11/launching-thegooddocsproject.html
 * Tweet: https://twitter.com/cameronshorter/status/1198893725239263233
 
-What is TheGoodDocsProject?
+Sent details to: 
+* WriteTheDocsAu Attendees 2019 <attendees2019@wtdau.topicbox.com>, 
+* thegooddocsproject@groups.io, 
+* newsletter@writethedocs.org
+* Slack:WriteTheDocs #general channel
 
-**“Best practice templates and writing instructions for documenting open-source software, **
-**collated from the best ideas within the documentarian community.”**
+# What is TheGoodDocsProject?
+
+“Best practice templates and writing instructions for documenting open-source software,
+collated from the best ideas within the documentarian community.”
 
 Incidentally, the templates will be directly applicable for other domains too. So far, we have draft templates for:
 * Overviews
@@ -15,6 +22,7 @@ Incidentally, the templates will be directly applicable for other domains too. S
 * Logging
 * References
 * Tutorials
+
 We officially launched our first 0.1 release at the recent WriteTheDocs - Australia conference and were honoured to have ~ 50 documentarians review our templates in a two-hour "fix-it" session.
 
 ## What next?
@@ -22,6 +30,7 @@ We officially launched our first 0.1 release at the recent WriteTheDocs - Austra
 * By ~ March 2020, we plan to publish a 0.2 release, incorporating suggestions to date.
 * We hope many documentarians will join us to help improve these templates.
 * And then, with a bit of luck, people will start using the templates.
+
 ## Highlights from WriteTheDocs - Australia
 A bunch of ideas were presented at the WriteTheDocs conference which I'd love to see captured in our templates and shared with others. These included:
 
@@ -43,8 +52,7 @@ Elle Geraghty discussed building information architectures, and avoiding social 
 ### Storytelling
 Jon Manning and Tim Nugent wove a compelling tag-team story about narrative in game design. If we can get technical writing to be as interesting as this, readers will absorb information more effectively.
 
-### 
-Tech Writing Workshop
+### Tech Writing Workshop
 Sarah Maddox presented Google's internal Tech Writing 101 workshop for Developers, which Google plan to share publicly. It will be great to harmonise this with TheGoodDocsProject.
 
 ### Release Notes
