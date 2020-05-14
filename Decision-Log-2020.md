@@ -3,6 +3,7 @@
 | :--------- | :----- | :------ | :------- |
 | YYYY-MM-DD | [Title](https://link.to.email) | [Passed](https://link.to.email)/ [Failed](https://link.to.email)/ Pending/Postponed YYYY-MM-DD | Comments (Optional)
 | 2020-05-14 | [Create 'incubator' repository for new template proposals](https://thegooddocsproject.groups.io/g/main/message/322) | Passed | 
-| 2020-05-14 | [Standing agenda item for the oldest PR](https://thegooddocsproject.groups.io/g/main/topic/74193354#318) | Passed | 
+| 2020-05-14 | [Create 'incubator' repository for new template proposals](https://thegooddocsproject.groups.io/g/main/message/322) | Passed | 
+| 2020-05-01 | [Join Open Collective to help fund template creation](https://thegooddocsproject.groups.io/g/main/topic/73207305#304) | Passed | 
 | 2020-11-02 | [Update Governance to include Roles:community, users, contributors, committers, PSC](https://thegooddocsproject.groups.io/g/main/message/249) | Passed | 
 
