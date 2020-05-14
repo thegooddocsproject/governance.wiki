@@ -4,6 +4,7 @@
 | :--------- | :----- | :------ | :------- |
 | YYYY-MM-DD | [Title](https://link.to.email) | [Passed](https://link.to.email)/ [Failed](https://link.to.email)/ Pending/Postponed YYYY-MM-DD | Comments (Optional)
 | 2019-11-20 | [rename #general channel to #announcements in Slack and lock down those allowed to post to the channel; create new #general channel](https://groups.io/g/thegooddocsproject/message/170) | Passed in weekly meeting 2019-11-20 | steering committee can post; anyone can comment on posts in #announcements
+| 2019-11-10 | [Create a Docs-As-Code repo)](https://thegooddocsproject.groups.io/g/main/topic/56885124#162) | Pending | |
 | 2019-11-10 | [keep track of announcements in our governance wiki](https://groups.io/g/thegooddocsproject/message/163) | Passed in weekly meeting 2019-11-20 | [First announcement](https://github.com/thegooddocsproject/governance/wiki/Announcement-1)
 | 2019-09-25 | [Use 0BSD license for templates initially](https://link.to.email) | [Passed](https://groups.io/g/thegooddocsproject/message/33) | Note that 0BSD references software, we will later encourage a revision of 0BSD to be created which references "copyrightable material" instead.
 | 2019-09-04 | [Use groups.io instead of SeasonOfDocs email list](https://lists.osgeo.org/pipermail/seasonofdocs/2019-September/000710.html) | [Passed](https://lists.osgeo.org/pipermail/seasonofdocs/2019-September/000734.html) 2019-09-18 | groups.io fulfills our requirements: archive downloads, public access
