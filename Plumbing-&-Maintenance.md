@@ -4,5 +4,5 @@
 | Service    | Who to Contact/How to get access |  Notes |
 | :--------- | :------------------------------- | :----- |
 | Github | Raise an issue in this repository if you need access | |
-| Groups.io email | | |
+| Groups.io email | ping @camerons or Jo Cook | |
 | thegooddocsproject.dev domain | ping @emckean | | 
