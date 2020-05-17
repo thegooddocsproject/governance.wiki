@@ -1,3 +1,5 @@
+* 2020-03-12 Insights from involvement in [Season of Docs 2019](Insights from mixing writers with open source
+)
 * 2019-12-16 Announcing TheGoodDocsProject at the Developer Relations Conference in London. Jo Cook's [blog post](https://archaeogeek.com/blog/2019/12/15/devrelcon2019/) and [slides](https://github.com/archaeogeek/devrelcon2019).
 * 2019-11-25 Launching TheGoodDocsProject at WriteTheDocs - Australia conference (and conference highlights) [Cameron Shorter's blog post](http://cameronshorter.blogspot.com/2019/11/launching-thegooddocsproject.html).
 * 2019-11-11 [[Announcement-1]] Fixit Workshop, at WriteTheDocs - Australia conference.
