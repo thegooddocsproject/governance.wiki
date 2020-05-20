@@ -1,6 +1,6 @@
 ## 2020-05-19
 Present:
-* .
+* Cameron Shorter, Aaron Peters, Daniel Beck, Morgan Craft, Erin McKean
 
 Proposed Agenda:
 * Discuss consolidating our Project Steering Committee
