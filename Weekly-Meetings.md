@@ -11,4 +11,6 @@ Proposed Agenda:
 * Standing last item: [oldest PR](https://github.com/thegooddocsproject/templates/pull/91)
 
 Notes:
-* .
+* want to have ease of note-taking but also save notes in the wiki -- share Google Docs notes and then transfer
+* want to have a minimum bar for Season of Docs applicants, but have it be *really* minimum 
+* look at Wikimedia requirements for SoD page: https://www.mediawiki.org/wiki/Season_of_Docs/Participants
