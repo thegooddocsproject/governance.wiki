@@ -2,14 +2,24 @@ As of May 2020, meetings happen weekly. We morning in Australia, Th night in Eur
 
 ## 2020-05-27
 Present:
-* .
+* Will Kelly
+* Amanda
+* Morgan Craft
+* Cameron Shorter
 
 Proposed Agenda:
-* Progress on Style Guide conversations (Alyssa)
-* Status of Open Collective (Erin)
+* ~Progress on Style Guide conversations (Alyssa)~ Postponed
+* ~Status of Open Collective (Erin)~ Postponed
 * Draft [Bounty task list](https://docs.google.com/document/d/1Uo3Rcc-rRaN4kmJpqwtUaVRJmDbYI4TkwjuNWNuBu9A/edit#)  (Cameron)
 * Other ideas?
-* Standing last item: [oldest PR](https://github.com/thegooddocsproject/templates/pull/112)
+* Standing last item: [oldest PR](https://github.com/thegooddocsproject/templates/pull/113)
+
+Notes:
+* Will and Amanda introduced themselves and we discussed Season of Docs ideas with them.
+* Yes, the bounty list could be covered by Season of Docs, or by separate Bounty sponsorship - although a process hasn't been worked out yet.
+* Will suggested the term "Reverse Engineering" for the task tech writers are often performing.
+* Morgan is providing feedback on the oldest pull request, which we have decided to close.
+
 
 ## 2020-05-20
 Present:
