@@ -1,6 +1,17 @@
 As of May 2020, meetings happen weekly. We morning in Australia, Th night in Europe/Africa, Th afternoon in the Americas. [Timeslot](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2020&month=5&day=20&hour=21&min=0&sec=0&p1=240&p2=136&p3=179&p4=224).
 
-## 2020-05-19
+## 2020-05-27
+Present:
+* .
+
+Proposed Agenda:
+* Progress on Style Guide conversations (Alyssa)
+* Status of Open Collective (Erin)
+* Draft [Bounty task list](https://docs.google.com/document/d/1Uo3Rcc-rRaN4kmJpqwtUaVRJmDbYI4TkwjuNWNuBu9A/edit#)
+* Other ideas? (Cameron)
+* Standing last item: [oldest PR](https://github.com/thegooddocsproject/templates/pull/112)
+
+## 2020-05-20
 Present:
 * Cameron Shorter, Aaron Peters, Daniel Beck, Morgan Craft, Erin McKean
 
