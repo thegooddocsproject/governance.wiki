@@ -7,8 +7,8 @@ Present:
 Proposed Agenda:
 * Progress on Style Guide conversations (Alyssa)
 * Status of Open Collective (Erin)
-* Draft [Bounty task list](https://docs.google.com/document/d/1Uo3Rcc-rRaN4kmJpqwtUaVRJmDbYI4TkwjuNWNuBu9A/edit#)
-* Other ideas? (Cameron)
+* Draft [Bounty task list](https://docs.google.com/document/d/1Uo3Rcc-rRaN4kmJpqwtUaVRJmDbYI4TkwjuNWNuBu9A/edit#)  (Cameron)
+* Other ideas?
 * Standing last item: [oldest PR](https://github.com/thegooddocsproject/templates/pull/112)
 
 ## 2020-05-20
