@@ -9,13 +9,13 @@ Proposed Agenda:
 ## 2020-06-03
 Present:
 
-Daniel Beck 
-Will Kelly 
-Cameron Shorter 
-Alyssa Rock 
-Erin McKean 
-Morgan Craft 
-Aaron Peters 
+* Daniel Beck 
+* Will Kelly 
+* Cameron Shorter 
+* Alyssa Rock 
+* Erin McKean 
+* Morgan Craft 
+* Aaron Peters 
 
 Proposed Agenda:
 
