@@ -18,6 +18,9 @@ Present:
 * Aaron Peters 
 * Clarence Cromwell
 
+Apologies:
+* Amanda
+
 Proposed Agenda:
 
 * Pick one of the topics from our [wishlist of tasks](https://docs.google.com/document/d/1Uo3Rcc-rRaN4kmJpqwtUaVRJmDbYI4TkwjuNWNuBu9A/edit)
@@ -25,8 +28,9 @@ Proposed Agenda:
    * put out for comments (2-3 weeks) then Markdownify :) 
 * Who will have permission to approve budget spending? Cameron suggests long term it be subset of our current Project Steering Committee. This will allow us to grow our Project Steering Committee, without having to worry about screening for bad actors.
    * will do by email; Erin to try to find examples from other OSS
-* Connect with SUSTAINOSS Docs working group [their last meeting](https://discourse.sustainoss.org/t/the-good-docs-wg/302/10)
+* Connect with SUSTAINOSS Docs working group [their last meeting](https://discourse.sustainoss.org/t/the-good-docs-wg/302/10). Action on Erin to do introductions.
 * Standing last item: [oldest PR](https://github.com/thegooddocsproject/thegooddocsproject.github.io/pull/6)
+   * Closed as our project has moved forward. Action on Cameron to revisit website pages.
 
 ## 2020-05-27
 Present:
