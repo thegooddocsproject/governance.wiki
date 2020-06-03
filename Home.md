@@ -4,3 +4,4 @@ Here we collect information about running TheGoodDocsProject.
 * [[Decision Log 2019]]
 * [[Licensing]]
 * [[Announcements]]
+* [[Weekly Meetings]]
