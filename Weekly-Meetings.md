@@ -16,6 +16,7 @@ Present:
 * Erin McKean 
 * Morgan Craft 
 * Aaron Peters 
+* Clarence Cromwell
 
 Proposed Agenda:
 
