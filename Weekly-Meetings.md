@@ -7,6 +7,7 @@ Proposed Agenda:
 
 * Pick one of the topics from our [wishlist of tasks](https://docs.google.com/document/d/1Uo3Rcc-rRaN4kmJpqwtUaVRJmDbYI4TkwjuNWNuBu9A/edit)
 * Who will have permission to approve budget spending? Cameron suggests long term it be subset of our current Project Steering Committee. This will allow us to grow our Project Steering Committee, without having to worry about screening for bad actors.
+* Connect with SUSTAINOSS Docs working group [their last meeting](https://discourse.sustainoss.org/t/the-good-docs-wg/302/10)
 * Standing last item: [oldest PR](https://github.com/thegooddocsproject/thegooddocsproject.github.io/pull/6)
 
 ## 2020-05-27
