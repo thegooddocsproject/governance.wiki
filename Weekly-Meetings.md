@@ -5,6 +5,7 @@ Present:
 
 Proposed Agenda:
 * discuss [Membership permissions structure on GitHub](https://thegooddocsproject.groups.io/g/main/message/126)
+* Standing last item: [oldest PR](https://github.com/thegooddocsproject/thegooddocsproject.github.io/pull/29)
 
 ## 2020-06-03
 Present:
