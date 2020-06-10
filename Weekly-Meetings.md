@@ -4,6 +4,7 @@ As of May 2020, meetings happen weekly at 21:00 UTC on the date given. (Wed morn
 Present: Erin McKean, Will Kelly, Morgan Craft, Alyssa Rock, Ashley Newton, Cameron Shorter, Aaron Peters, Lana B
 
 Proposed Agenda:
+* Notes from Australian time meeting: Cameron to send notes 
 * updates on [Style Guide](https://meet.google.com/linkredirect?authuser=0&dest=https%3A%2F%2Fdocs.google.com%2Fdocument%2Fd%2F1HxtaiayAJZvF0ZfNjLvRH3vYMvGTEki_TK8hFilQNJ0%2Fedit%3Fusp%3Dsharing) from Alyssa
    * next step is to clean up comments and make clean doc 
    * use project as trial run for testing the split between instructions to user of template and instructions for readers of the docs 
@@ -23,8 +24,8 @@ Proposed Agenda:
 * Standing last item: [oldest PR](https://github.com/thegooddocsproject/thegooddocsproject.github.io/pull/29) CLOSED 
 * next time -- set up way for people to volunteer to take notes? set Slack reminder for meeting agenda on Tuesdays :) 
 * we're out of `good-first-issue` and `help-wanted` tags ... need to make more 
+* Morgan working on PR template template :) and will look at one for the incubator repo too! 
 
-Notes from Australian time meeting: Cameron to send notes 
 
 ## 2020-06-03
 Present:
