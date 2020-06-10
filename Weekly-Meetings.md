@@ -5,6 +5,10 @@ Present: Erin McKean, Will Kelly, Morgan Craft, Alyssa Rock, Ashley Newton, Came
 
 Proposed Agenda:
 * updates on [Style Guide](https://meet.google.com/linkredirect?authuser=0&dest=https%3A%2F%2Fdocs.google.com%2Fdocument%2Fd%2F1HxtaiayAJZvF0ZfNjLvRH3vYMvGTEki_TK8hFilQNJ0%2Fedit%3Fusp%3Dsharing) from Alyssa
+   * next step is to clean up comments and make clean doc 
+   * use project as trial run for testing the split between instructions to user of template and instructions for readers of the docs 
+   * note: using HTML comments won't render on Github
+   * need a template for templates -- METADOCUMENTATION ❤️ 
 * discuss [Membership permissions structure on GitHub](https://thegooddocsproject.groups.io/g/main/message/126)
    * Possible solutions: possibly Apache model? 
    * PSC: decisions about overall direction of project. 
