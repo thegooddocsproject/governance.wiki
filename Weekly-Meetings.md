@@ -1,7 +1,7 @@
 As of May 2020, meetings happen weekly at 21:00 UTC on the date given. (Wed morning in Australia, Th night in Europe/Africa, Wed afternoon in the Americas.) [Timeslot](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2020&month=5&day=20&hour=21&min=0&sec=0&p1=240&p2=136&p3=179&p4=224).
 
 ## 2020-06-10
-Present:
+Present: Erin McKean, Will Kelly, Morgan Craft, Alyssa Rock, Ashley Newton, Cameron Shorter
 
 Proposed Agenda:
 * discuss [Membership permissions structure on GitHub](https://thegooddocsproject.groups.io/g/main/message/126)
