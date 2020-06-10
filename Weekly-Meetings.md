@@ -21,6 +21,7 @@ Proposed Agenda:
    * anyone can raise PR/join email list 
    * Erin to write up and send email proposal :)  
 * Standing last item: [oldest PR](https://github.com/thegooddocsproject/thegooddocsproject.github.io/pull/29) CLOSED 
+* next time -- set up way for people to volunteer to take notes? set Slack reminder for meeting agenda on Tuesdays :) 
 
 Notes from Australian time meeting: Cameron to send notes 
 
