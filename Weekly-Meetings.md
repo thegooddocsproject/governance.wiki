@@ -6,16 +6,16 @@ Present: Erin McKean, Will Kelly, Morgan Craft, Alyssa Rock, Ashley Newton, Came
 Proposed Agenda:
 * updates on Style Guide
 * discuss [Membership permissions structure on GitHub](https://thegooddocsproject.groups.io/g/main/message/126)
-   Possible solutions: possibly Apache model? 
-   PSC: decisions about overall direction of project
-   Also throwing budget decisions into the mix -- that adds risk
-   Subgroup for budget decisions who answer to project steering committee?
-   level below PSC: technically adept people to be committers -- can approve PRs
-   PSC should nominate, then approve (at least a month of good commits, active time in project)
-   should have minimum quantitative bar of activity, regular review by PSC to add new committers (monthly? quarterly?)
-   at least three months activity to be on PSC 
-   anyone can raise PR/join email list
-   Erin to write up and send email proposal :) 
+   * Possible solutions: possibly Apache model? 
+   * PSC: decisions about overall direction of project. 
+   * Also throwing budget decisions into the mix -- that adds risk 
+   * Subgroup for budget decisions who answer to project steering committee?  
+   * level below PSC: technically adept people to be committers -- can approve PRs. 
+   * PSC should nominate, then approve (at least a month of good commits, active time in project). 
+   * should have minimum quantitative bar of activity, regular review by PSC to add new committers (monthly? quarterly?)
+   * at least three months activity to be on PSC  
+   * anyone can raise PR/join email list 
+   * Erin to write up and send email proposal :)  
 * Standing last item: [oldest PR](https://github.com/thegooddocsproject/thegooddocsproject.github.io/pull/29)
 
 Notes from Australian time meeting: Cameron to send notes 
