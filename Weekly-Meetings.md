@@ -20,7 +20,7 @@ Proposed Agenda:
    * at least three months activity to be on PSC  
    * anyone can raise PR/join email list 
    * Erin to write up and send email proposal :)  
-* Standing last item: [oldest PR](https://github.com/thegooddocsproject/thegooddocsproject.github.io/pull/29)
+* Standing last item: [oldest PR](https://github.com/thegooddocsproject/thegooddocsproject.github.io/pull/29) CLOSED 
 
 Notes from Australian time meeting: Cameron to send notes 
 
