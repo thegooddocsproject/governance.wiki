@@ -4,7 +4,7 @@ As of May 2020, meetings happen weekly at 21:00 UTC on the date given. (Wed morn
 Present: Erin McKean, Will Kelly, Morgan Craft, Alyssa Rock, Ashley Newton, Cameron Shorter, Aaron Peters, Lana B
 
 Proposed Agenda:
-* updates on Style Guide
+* updates on [Style Guide](https://meet.google.com/linkredirect?authuser=0&dest=https%3A%2F%2Fdocs.google.com%2Fdocument%2Fd%2F1HxtaiayAJZvF0ZfNjLvRH3vYMvGTEki_TK8hFilQNJ0%2Fedit%3Fusp%3Dsharing) from Alyssa
 * discuss [Membership permissions structure on GitHub](https://thegooddocsproject.groups.io/g/main/message/126)
    * Possible solutions: possibly Apache model? 
    * PSC: decisions about overall direction of project. 
