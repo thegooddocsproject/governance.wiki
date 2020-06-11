@@ -5,7 +5,7 @@ Present:
 
 Proposed Agenda: 
 
-## 2020-06-10
+## 2020-06-10 US/AU timezone
 Present: Erin McKean, Will Kelly, Morgan Craft, Alyssa Rock, Ashley Newton, Cameron Shorter, Aaron Peters, Lana B
 
 Proposed Agenda:
@@ -31,6 +31,16 @@ Proposed Agenda:
 * we're out of `good-first-issue` and `help-wanted` tags ... need to make more 
 * Morgan working on PR template template :) and will look at one for the incubator repo too! 
 
+## 2020-06-10 AU/EU timezone
+Present: Cameron, Lana, Jared, Chris, Daniel
+
+Some great conversation about long term vision for the project, but sorry, my notes are pretty crappy.
+* Introduction from Lana, who is interested in Information Architecture
+* Chris Ward has a bunch of material and tools (such as linter bits) which he reckons is looking for a home and The Good Docs Project might be a good place for it. 
+* Discussed whether tools should fit under The Good Docs Project's scope.
+* Led to noticing that the [Tech Writer Patterns](https://docs.google.com/document/d/1Uo3Rcc-rRaN4kmJpqwtUaVRJmDbYI4TkwjuNWNuBu9A/edit?ts=5ee101a3) doc is good for helping people focus just on one component. So we don't have to exclude a section, we just put it into a different working group, nicely bounded by the definition of the problem being solved.
+* Suggestions about reaching out getting visibility by reaching out to high profile organisations, and in particular open source foundations. Lana had some ideas here.
+* Actions: Lana and Chris and going to look around a bit more to find out where they might fit in.
 
 ## 2020-06-03
 Present:
