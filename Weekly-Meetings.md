@@ -4,6 +4,11 @@ As of May 2020, meetings happen weekly at 21:00 UTC on the date given. (Wed morn
 Present: 
 
 Proposed Agenda: 
+* Budget Approval Process
+* Discuss: [consensus model](https://en.wikipedia.org/wiki/Consensus-seeking_decision-making)? As used by [NodeJS](https://nodejs.org/en/about/governance/)
+* Progress: style guide template?
+* Progess: [PR Template](https://github.com/thegooddocsproject/templates/pull/149)
+* Standing last item: [Oldest PR](https://github.com/thegooddocsproject/governance/pull/7)
 
 ## 2020-06-10 US/AU timezone
 Present: Erin McKean, Will Kelly, Morgan Craft, Alyssa Rock, Ashley Newton, Cameron Shorter, Aaron Peters, Lana B
