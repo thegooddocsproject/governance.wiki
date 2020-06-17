@@ -4,12 +4,15 @@ Running notes are kept [here](https://docs.google.com/document/d/13xr5PLMMqm6Rz_
 
 ## 2020-06-17
 Present: 
+* .
 
 Proposed Agenda: 
-* Budget Approval Process
-* Discuss: [consensus model](https://en.wikipedia.org/wiki/Consensus-seeking_decision-making)? As used by [NodeJS](https://nodejs.org/en/about/governance/)
-* Progress: style guide template?
-* Progess: [PR Template](https://github.com/thegooddocsproject/templates/pull/149)
+* Budget Approval [Principles](https://docs.google.com/document/d/1p-Cc44saQDt1BECXCNwwlQDFzaDE-WRPp0R-P5zMB1Q/edit) and [Process](https://docs.google.com/document/d/1upcuwvc1BuvrMFqtcekBIs_ygjR91G40oOpPf3jOnxE/edit?ts=5ee2b634)
+* Decisions:
+  * [Current decision process](https://github.com/thegooddocsproject/governance/blob/master/ProjectSteeringCommittee.md#decisions)
+  * [consensus model](https://en.wikipedia.org/wiki/Consensus-seeking_decision-making)? As used by [NodeJS](https://nodejs.org/en/about/governance/)
+* Progress: [style guide template](https://docs.google.com/document/d/1HxtaiayAJZvF0ZfNjLvRH3vYMvGTEki_TK8hFilQNJ0/edit)?
+* Progress: [PR Template](https://github.com/thegooddocsproject/templates/pull/149)
 * Standing last item: [Oldest PR](https://github.com/thegooddocsproject/governance/pull/7)
 
 ## 2020-06-10 US/AU timezone
