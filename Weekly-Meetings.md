@@ -7,7 +7,6 @@ Present:
 * .
 
 Proposed Agenda: 
-* update on budget process doc
 * Request for list for template-testers
 * Standing last item: [Oldest PR](https://github.com/thegooddocsproject/governance/pull/7)
 
