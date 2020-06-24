@@ -2,6 +2,15 @@ As of May 2020, meetings happen weekly at 21:00 UTC on the date given. (Wed morn
 
 Running notes are kept [here](https://docs.google.com/document/d/13xr5PLMMqm6Rz_yXzxl5WMOwY9H6liB1abU_i0-ws60/edit#heading=h.cznesotejxe8), then moved into the agenda after the meeting. 
 
+## 2020-06-24
+Present: 
+* .
+
+Proposed Agenda: 
+* update on budget process doc
+* Request for list for template-testers
+* Standing last item: [Oldest PR](https://github.com/thegooddocsproject/governance/pull/7)
+
 ## 2020-06-17
 Present: 
 * .
