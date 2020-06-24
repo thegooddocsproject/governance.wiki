@@ -3,12 +3,20 @@ As of May 2020, meetings happen weekly at 21:00 UTC on the date given. (Wed morn
 Running notes are kept [here](https://docs.google.com/document/d/13xr5PLMMqm6Rz_yXzxl5WMOwY9H6liB1abU_i0-ws60/edit#heading=h.cznesotejxe8), then moved into the agenda after the meeting. 
 
 ## 2020-06-24
-Present: 
-* .
+Present: Will Kelly, Cameron Shorter, Erin McKean, Daniel Beck 
+
 
 Proposed Agenda: 
-* Request for list for template-testers
-* Standing last item: [Oldest PR](https://github.com/thegooddocsproject/governance/pull/7)
+ * Wrap up Morgan’s PR => Daniel to send changes 
+ * Will Sharing template progress
+   * Will send to list!
+ * Request for list for template-testers
+   * Put on hold until Github rolls out discussions 👍
+ * Ping Erin w/mailing address if you want Doctopus stickers! 
+ * Standing last item: Oldest PR
+   * Email to Lana out for discussion  
+   * Cameron to close PR
+
 
 ## 2020-06-17
 Present: 
