@@ -13,7 +13,7 @@ Proposed Agenda:
 
 ## 2020-06-17
 Present: 
-* .
+* emckean, Cameron Shorter, Alyssa Rock, Daniel Beck  Morgan Craft, Will Kelly
 
 Proposed Agenda: 
 * Budget Approval [Principles](https://docs.google.com/document/d/1p-Cc44saQDt1BECXCNwwlQDFzaDE-WRPp0R-P5zMB1Q/edit) and [Process](https://docs.google.com/document/d/1upcuwvc1BuvrMFqtcekBIs_ygjR91G40oOpPf3jOnxE/edit?ts=5ee2b634)
@@ -23,6 +23,26 @@ Proposed Agenda:
 * Progress: [style guide template](https://docs.google.com/document/d/1HxtaiayAJZvF0ZfNjLvRH3vYMvGTEki_TK8hFilQNJ0/edit)?
 * Progress: [PR Template](https://github.com/thegooddocsproject/templates/pull/149)
 * Standing last item: [Oldest PR](https://github.com/thegooddocsproject/governance/pull/7)
+
+Notes:
+* Budget Approval Principles and Process
+   * Erin to revise process and give a heads-up when ready for review
+* Decisions:
+   * Current decision process
+      * consensus model? As used by NodeJS
+      * Think about and discuss at future meeting?
+* Progress: style guide template?
+   * What’s Chronologue? github.com/thegooddocsproject/chronologue
+* Where do templates live? Embedded or linked?
+   * Linked so not two places for templates
+* Progress: PR Template
+   * Ready to go
+* Update contributor -- point people to issues
+   * Morgan to take this on :) 
+* Standing last item: Oldest PR
+   * Cameron to review
+* Next week: Will on the templates of templates 
+
 
 ## 2020-06-10 US/AU timezone
 Present: Erin McKean, Will Kelly, Morgan Craft, Alyssa Rock, Ashley Newton, Cameron Shorter, Aaron Peters, Lana B
