@@ -17,8 +17,15 @@ Proposed Agenda:
    * Email to Lana out for discussion  
    * Cameron to close PR
 
+## 2020-06-17 AU/EU Timezone
+Attendees: Cameron Shorter, Lana Brindley, Chris Ward
 
-## 2020-06-17
+* Lana has been knocking over a number of our backlog of issues. Thanks. It would be helpful for her to have more access so she could claim an issue before working on it.
+* Which leads into conversation around us needing to do a better job of defining our job roles within the project, so we can set up access to people like Lana. (Hanging action). Suggested Lana mention these challenges on list to encourage us to do something about it. She is welcome to offer to lead it too.
+* Talked about TheGoodDocsProject not really having a “Howto get started process”, and that this would be a good Season of Docs initiative, which would dovetail with an Information Architecture type project. This doc is sort of the README, or index page, which ties in with other pages. Hopefully Lana will start floating some of these ideas around.
+* Touched on our decision making process, and that we probably should move this out from the principles doc into our Decisions making process. 
+
+## 2020-06-17 US/AU timezone
 Present: 
 * emckean, Cameron Shorter, Alyssa Rock, Daniel Beck  Morgan Craft, Will Kelly
 
