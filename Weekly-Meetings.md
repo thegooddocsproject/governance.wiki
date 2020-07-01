@@ -3,13 +3,56 @@ As of May 2020, meetings happen weekly at 21:00 UTC on the date given. (Wed morn
 Running notes are kept [here](https://docs.google.com/document/d/13xr5PLMMqm6Rz_yXzxl5WMOwY9H6liB1abU_i0-ws60/edit#heading=h.cznesotejxe8), then moved into the agenda after the meeting. 
 
 ## 2020-07-01
-Present: 
+Present: Lana B, Cameron Shorter, Alyssa Rock, Morgan Craft, Aaron Peters, Erin McKean, Daniel Beck
 
-Proposed Agenda: 
- * update from AUS meeting?
- * SoD updates?
- * [Budget process](https://docs.google.com/document/d/1upcuwvc1BuvrMFqtcekBIs_ygjR91G40oOpPf3jOnxE/edit#) update (@emckean)
- * Standing last item: [Oldest PR](https://github.com/thegooddocsproject/thegooddocsproject.github.io/pull/31/files)
+Proposed Agenda:
+
+
+
+*   update from AUS meeting?
+    *   SoD: should have topics up and polished, make them look awesome
+        *   Lana has added work on templates and IA
+        *   Daniel & Chris Ward to add as well
+        *   Is there anything else that people are interested in?
+            *   Morgan/Alyssa? Updates on goals
+                *   Alyssa -- working on fictional Chronologue stuff
+                    *   Need bootstrap documentation mechanism -- invited Derek to join (on vacation for next two weeks) wizard about toolsets
+                    *   Syncspace docs bootstrap to Chronologue
+                    *   Set up Slack channel for #chronologue-docs (done)
+        *   Jared’s question: definition of ‘done’ for next release
+            *   Can we use SoD to define?
+                *   Projects: MVP template set?
+                *   Daniel’s def of quality and checklist?
+                *   Chris Ward sorting out WYSWYG + Git versioning?
+            *   Can we just use semantic versioning and YOLO?
+                *   Can we do 1.0 at end of SoD?
+                *   Is it 1.0 when we have examples for each templates? What’s the checklist?
+*   Morgan: where do proposals land: incubator repo?
+    *   Do update to PR template
+    *   We still need issue templates for these
+    *   Workflow/docops tooling -- want to contribute here
+    *   Interested to see what Chris Ward is working on
+*   Aaron: also interested in plumbing Google Docs to Github
+    *   Have put high-level thoughts in the project doc
+    *   Editor-agnostic approach
+    *   Good point brought up: Needs to align with personas, can pitch on that as step 0?
+    *   Should get proposal put together if want to do SoD
+    *   More interested in volunteer, tooling not great fit for SoD
+    *   Maybe alternative funding coming in
+    *   Check in w/Chris Ward?
+*   ~~SoD updates?~~
+*   [Budget process](https://docs.google.com/document/d/1upcuwvc1BuvrMFqtcekBIs_ygjR91G40oOpPf3jOnxE/edit#) update (@emckean)
+    *   Rockstars and plumbers: find all the possible plumbers! 
+    *   Separate out the conflict resolution to a different process 
+*   Incubator
+    *   Anyone can do a PR!
+    *   Playground
+    *   Then move work to template repo
+    *   Bigger proposals for things that need project management -- maybe inside governance? Things with acceptance criteria
+    *   Checklist for whether you should need a proposal -- 
+*   Standing last item: [Oldest PR](https://github.com/thegooddocsproject/thegooddocsproject.github.io/pull/31/files)
+    *   Closed, left comment
+*   [Make Sense of Any Mess ](http://www.howtomakesenseofanymess.com/)
 
 ## 2020-06-24
 Present: Will Kelly, Cameron Shorter, Erin McKean, Daniel Beck 
