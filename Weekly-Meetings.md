@@ -8,7 +8,7 @@ Present:
 Proposed Agenda: 
  * update from AUS meeting?
  * SoD updates?
- * Budget process update (@emckean)
+ * [Budget process](https://docs.google.com/document/d/1upcuwvc1BuvrMFqtcekBIs_ygjR91G40oOpPf3jOnxE/edit#) update (@emckean)
  * Standing last item: [Oldest PR](https://github.com/thegooddocsproject/thegooddocsproject.github.io/pull/31/files)
 
 ## 2020-06-24
