@@ -2,6 +2,15 @@ As of May 2020, meetings happen weekly at 21:00 UTC on the date given. (Wed morn
 
 Running notes are kept [here](https://docs.google.com/document/d/13xr5PLMMqm6Rz_yXzxl5WMOwY9H6liB1abU_i0-ws60/edit#heading=h.cznesotejxe8), then moved into the agenda after the meeting. 
 
+## 2020-07-01
+Present: 
+
+Proposed Agenda: 
+ * update from AUS meeting?
+ * SoD updates?
+ * Budget process update (@emckean)
+ * Standing last item: [Oldest PR](https://github.com/thegooddocsproject/thegooddocsproject.github.io/pull/31/files)
+
 ## 2020-06-24
 Present: Will Kelly, Cameron Shorter, Erin McKean, Daniel Beck 
 
