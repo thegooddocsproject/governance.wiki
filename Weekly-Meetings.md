@@ -2,6 +2,19 @@ As of May 2020, meetings happen weekly at 21:00 UTC on the date given. (Wed morn
 
 Running notes are kept [here](https://docs.google.com/document/d/13xr5PLMMqm6Rz_yXzxl5WMOwY9H6liB1abU_i0-ws60/edit#heading=h.cznesotejxe8), then moved into the agenda after the meeting. 
 
+## 2020-07-08
+Present:
+* Cameron Shorter
+
+Proposed Agenda:
+* Season of Docs proposals (due this week)
+*   [Proposed project to integrate tooling](https://docs.google.com/document/d/1AI-i1LZUouds0lWmAoLkqff63IANokTBQ_OEgiJDENQ/) from Chris Ward
+*   [Proposal to implement a docs audit framework](https://docs.google.com/document/d/1e6Jc6zh-aMiEKP3BCRb5IVy4Y_FCzugYINeMcJqO9ds/), from Daniel Beck.
+*   [Template for Templates proposal](https://docs.google.com/document/d/1h-KCHxc0exhhjH8XrOTSlW_MkG6GNvzVx2BJXo9C4Hs/edit?usp=sharing) from Lana Brindley
+*   [Information Architecture Guide](https://docs.google.com/document/d/1JaiEJnSN0-5VSA2xYPzS1XrUjdzau3m4DwIeZd4EfOo/) proposal from Lana Brindley
+
+*   Standing last item: [Oldest PR]()
+
 ## 2020-07-01
 Present: Lana B, Cameron Shorter, Alyssa Rock, Morgan Craft, Aaron Peters, Erin McKean, Daniel Beck
 
