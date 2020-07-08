@@ -2,18 +2,53 @@ As of May 2020, meetings happen weekly at 21:00 UTC on the date given. (Wed morn
 
 Running notes are kept [here](https://docs.google.com/document/d/13xr5PLMMqm6Rz_yXzxl5WMOwY9H6liB1abU_i0-ws60/edit#heading=h.cznesotejxe8), then moved into the agenda after the meeting. 
 
-## 2020-07-08
+## **2020-07-08 US/AU Timezone**
+
 Present:
-* Cameron Shorter
+
+*   Cameron Shorter, Morgan Craft, Lana B., Aaron Peters, Daniel Beck, Erin McKean, Rigs Caballero
+
+Highlights:
+
+*   Talked about much of the content from the AU Timezone meeting
+*   Cameron is suggesting we invite some more people into becoming mentors
+    *   Morgan volunteered to be a mentor to anyone looking for more technical help and upskilling
+*   Rigs has joined, and has approval from his manager to put part of his 20% Google time toward The Good Docs Project :)
+*   Morgan to review Daniel’s proposal and look to find alignment to some of his work from gitBabel being part of the larger eco-system.
+*   Discussions of proposals (Lana, Daniel, Aaron)
+*   Aaron Peters is interested in helping Chris Ward in a volunteer capacity. (Aaron is a Business Analyst.) Cameron suggested Aaron reach out to Chris and offer his services. 
 
 Proposed Agenda:
-* Season of Docs proposals (due this week)
+
+*   Standing last item: [Oldest PR](https://github.com/thegooddocsproject/governance/wiki/Weekly-Meetings)
+
+
+## **2020-07-08 AU/EU Timezone**
+
+Present:
+
+*   Cameron Shorter, Lana, Daniel, Chris, Ankita
+
+Apologies:
+
+*   Jared Morgan
+
+Proposed Agenda:
+
+*   Season of Docs proposals (due this week)
     *   [Proposed project to integrate tooling](https://docs.google.com/document/d/1AI-i1LZUouds0lWmAoLkqff63IANokTBQ_OEgiJDENQ/) from Chris Ward
     *   [Proposal to implement a docs audit framework](https://docs.google.com/document/d/1e6Jc6zh-aMiEKP3BCRb5IVy4Y_FCzugYINeMcJqO9ds/), from Daniel Beck.
     *   [Template for Templates proposal](https://docs.google.com/document/d/1h-KCHxc0exhhjH8XrOTSlW_MkG6GNvzVx2BJXo9C4Hs/edit?usp=sharing) from Lana Brindley
     *   [Information Architecture Guide](https://docs.google.com/document/d/1JaiEJnSN0-5VSA2xYPzS1XrUjdzau3m4DwIeZd4EfOo/) proposal from Lana Brindley
-* Migrating test the docs (Chris Ward)
-* Standing last item: [Oldest PR](https://github.com/thegooddocsproject/templates/pull/127)
+*   Migrating test the docs (Chris Ward)
+
+Highlights:
+
+*   Lana points out that Information Architecture should come before templates
+*   Daniel notes that it will help to have Information Architecture to reference from his checklists.
+*   Chris notes that Cameron’s suggestion of a Google front end into a git backend (or similar) is probably harder and more problematic than could easily be scoped in a Season of Docs project. 
+*   Chris is planning to put together another proposal which will be closer to his experience which is based around helping projects implement tools behind a style guide - including click selection of a pull down list of style guides (or similar). This would be based on material he has access to.
+*   Chris has style guides he wants to bring into The Good Docs Project repository. He will need git admin access for this. Action on Cameron to work with Chris to set this up when Chris is ready, assuming committee agree to accept the material.
 
 ## 2020-07-01
 Present: Lana B, Cameron Shorter, Alyssa Rock, Morgan Craft, Aaron Peters, Erin McKean, Daniel Beck
