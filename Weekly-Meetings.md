@@ -13,7 +13,7 @@ Proposed Agenda:
     *   [Template for Templates proposal](https://docs.google.com/document/d/1h-KCHxc0exhhjH8XrOTSlW_MkG6GNvzVx2BJXo9C4Hs/edit?usp=sharing) from Lana Brindley
     *   [Information Architecture Guide](https://docs.google.com/document/d/1JaiEJnSN0-5VSA2xYPzS1XrUjdzau3m4DwIeZd4EfOo/) proposal from Lana Brindley
 * Migrating test the docs (Chris Ward)
-* Standing last item: [Oldest PR]()
+* Standing last item: [Oldest PR](https://github.com/thegooddocsproject/templates/pull/127)
 
 ## 2020-07-01
 Present: Lana B, Cameron Shorter, Alyssa Rock, Morgan Craft, Aaron Peters, Erin McKean, Daniel Beck
