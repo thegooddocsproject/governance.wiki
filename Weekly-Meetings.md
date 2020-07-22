@@ -18,7 +18,7 @@ Present: Cameron Shorter, Jared Morgan, Lana Brindley, Daniel Beck, Ankita Tripa
     *   [https://docs.google.com/document/d/1Ym1J031pkYZC6_XBQCRl4TmX98S9O3xu2I7zQjRK6o8/edit?usp=sharing](https://docs.google.com/document/d/1Ym1J031pkYZC6_XBQCRl4TmX98S9O3xu2I7zQjRK6o8/edit?usp=sharing)
     *   Need to decide on a timeline for getting v1.0 ready
 *   Cameron is going to try and get some seed Templates from Google. In particular, templates that were used to create [https://cloud.google.com/spanner/docs](https://cloud.google.com/spanner/docs) 
-*   
+*   We agreed to continue this APAC/EU weekly meeting timeslot. Wednesdays: https://www.timeanddate.com/worldclock/meetingdetails.html?hour=10&min=30&sec=0&p1=240&p2=47&p3=44&p4=389&p5=37&p6=136
 
 
 ## **2020-07-15 US/AU Timezone**
