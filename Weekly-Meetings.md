@@ -2,14 +2,49 @@ As of May 2020, meetings happen weekly at 21:00 UTC on the date given. (Wed morn
 
 Running notes are kept [here](https://docs.google.com/document/d/13xr5PLMMqm6Rz_yXzxl5WMOwY9H6liB1abU_i0-ws60/edit#heading=h.cznesotejxe8), then moved into the agenda after the meeting. 
 
+## **2020-07-22 APAC/EU Timezone**
+
+Present: Cameron Shorter, Jared Morgan, Lana Brindley, Daniel Beck, Ankita Tripathi, Viraji Ogodapola
+
+
+
+*   Communicating iterative updates about progress made in Season of Docs
+    *   Jared suggested that we should try and line up a “Early Access” preview in time for Write The Docs Australia 3-4 December 2020: [https://www.writethedocs.org/conf/australia/2020/](https://www.writethedocs.org/conf/australia/2020/)
+    *   Daniel suggested that we should also try to release updates through email/socials every time we approve a pull request.
+    *   Daniel suggested we could use the GitHub release tag feature to create a draft release note for each tag. Daniel to add an item to the PR checklist to update the draft after merges.
+    *   Want to define deliverables for an end date release, probably around Feb 2021, so we have something to aim for.
+    *   Suggested we use our high level Kanban to track high level deliverables.
+*   Lana created a proto-plan. There is quite a lot of variation between the different project proposals, this is an attempt to align the vision and give it a timeline. Please feel free to edit as you see fit.
+    *   [https://docs.google.com/document/d/1Ym1J031pkYZC6_XBQCRl4TmX98S9O3xu2I7zQjRK6o8/edit?usp=sharing](https://docs.google.com/document/d/1Ym1J031pkYZC6_XBQCRl4TmX98S9O3xu2I7zQjRK6o8/edit?usp=sharing)
+    *   Need to decide on a timeline for getting v1.0 ready
+*   Cameron is going to try and get some seed Templates from Google. In particular, templates that were used to create [https://cloud.google.com/spanner/docs](https://cloud.google.com/spanner/docs) 
+*   
+
+
 ## **2020-07-15 US/AU Timezone**
 
-Present:
+Present: Cameron Shorter, Daniel Beck, Aaron Peters, Morgan Craft, Erin McKean
 
-Proposed Agenda:
-*   SoD report 
+
+
+*   SoD report
+    *   15ish applications, some not detailed
+    *   Followon proposals from donations 
+    *   Template of templates/IA guide from Lana -- both or one, seems like both? Need to follow up to figure out which will go first
+    *   Next to work on Daniel’s checklist project
+    *   Erin to follow up with OC donation 
 *   Last call for comments on [budget process](https://docs.google.com/document/d/1upcuwvc1BuvrMFqtcekBIs_ygjR91G40oOpPf3jOnxE/edit?ts=5ee2b634)
-*   Standing last item: [Oldest PR](https://github.com/thegooddocsproject/incubator/pull/2) and [(same day)](https://github.com/thegooddocsproject/chronologue/pull/1) 
+*   Standing last item: [Oldest PR](https://github.com/thegooddocsproject/chronologue/pull/1) and ([same day](https://github.com/thegooddocsproject/incubator/pull/2))
+    *   merged #149 template
+    *   Contributor guidelines needs update for incubator repo -- @Morgan to raise issues
+    *   Needs docs around labeling
+        *   Morgan round up existing issues and make recs
+        *   First in template repo, then move over to incubator
+*   Move governance to website -- Erin will open an issue unless someone else gets there first :) 
+*   Aaron sent note to Chris about his proposal (about Vale)
+*   Aaron pick up README issue?
+    *   README in root rather than folders (Morgan feels strongly about this :)) 
+    *   [https://en.wikipedia.org/wiki/README](https://en.wikipedia.org/wiki/README)
 
 ## **2020-07-08 US/AU Timezone**
 
