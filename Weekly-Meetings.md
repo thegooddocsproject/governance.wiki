@@ -5,6 +5,12 @@ As of July 2020, we have two weekly video meetings, split half a day apart:
 Running notes are kept [here](https://docs.google.com/document/d/13xr5PLMMqm6Rz_yXzxl5WMOwY9H6liB1abU_i0-ws60/edit#heading=h.cznesotejxe8), then archived below.
 
 Reach out on our #general channel on slack if you'd like to come.
+## 2020-07-29 US/AU Timezone
+Present:   
+Agenda: 
+* Budget process update
+* thegooddocsproject.dev domain renewal -- DONE
+* Standing last item: [Oldest PR](https://github.com/thegooddocsproject/chronologue/pull/1) and ([same day](https://github.com/thegooddocsproject/incubator/pull/2))
 
 ## 2020-07-22 US/AU Timezone
 Present:   
