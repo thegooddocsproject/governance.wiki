@@ -5,6 +5,336 @@ As of July 2020, we have two weekly video meetings, split half a day apart:
 Running notes are kept [here](https://docs.google.com/document/d/13xr5PLMMqm6Rz_yXzxl5WMOwY9H6liB1abU_i0-ws60/edit#heading=h.cznesotejxe8), then archived below.
 
 Reach out on our #general channel on slack if you'd like to come.
+
+## **2020-08-27 US/AU/EU Timezone**
+
+Present: Cameron Shorter, Rigs Caballero, Felicity Brand, Aidan Doherty, Aaron Peters
+
+Notes:
+
+
+
+*   Proposed Write the Docs Australia/India submission:
+
+
+
+---
+
+
+**Title:** The Good Docs Project 2.0 released at Write the Docs
+
+**Abstract:**
+
+A bunch of us documentarians in [The Good Docs Project](https://thegooddocsproject.dev) are in skunk-works creating best practices for documenting open source software. We will  be launching our 2020 initiatives at this Write the Docs conference.
+
+By showtime, this is expected to cover:
+
+* Writing templates for key doc types.
+
+* How to build your own templates.
+
+* How to build an information architecture which incorporates these templates.
+
+* A doc audit framework - to help assess your doc quality.
+
+* How to apply a style guide by extending an existing one.
+
+* Setting up and maintaining glossaries, word lists, and preferred word lists, which are derived from multiple sources.
+
+* And likely a few bonus extras.
+
+In this presentation we will provide a “State of the Good Docs”, presenting the highlights of each of these initiatives (lightning talk style), by the people deeply involved in it.
+
+
+
+---
+
+
+
+
+*   Google’s doctype templates
+    *   Meeting on 3 Sept. A Yes/No decision won’t happen till after that.
+    *   Answers to Felicity questions:
+        *   Recent Write the Docs podcast was about templates. Jared mentioned The Good Docs Project
+        *   A Googler was interviewed about templates, and they were talking about docs which were build from the templates we are getting.
+        *   “Cleaning of Google content” means removing any Google specific terms, links to internal Google pages and the like. Will need to be done by Goolgers before releasing outside.
+*   Shall we approve [processes 2.0](https://github.com/thegooddocsproject/thegooddocsproject.github.io/pull/43)?
+    *   Consider whether these are too tied to GSoD processes.
+    *   APEC voted +1 in favour of accepting current processes - with a further iteration to address comments that have been raised.
+    *   Rigs encourages people to spend time on review.
+    *   Rigs, Aidan and Felicity plan to reread and provide feedback.
+    *   Morgan +1 for putting out
+    *   All present agreed to provide feedback by end of week. 
+*   Glossary project kickoff this week
+    *   Tech Writer help will be needed in defining [fields in a glossary entry](https://docs.google.com/presentation/d/1fZxe4YRXKfYU5rAjk5GPRNyDRbwqT9NV406jjX8nB4k/edit?ts=5f43b856#slide=id.g94625946e7_1_19)
+*   Website
+    *   Move to Hugo?
+    *   Rigs in favour of moving to Hugo. Better than jekyll, more reliable.
+    *   Morgan, Rigs offering to coordinate volunteers. (Volunteers needed.)
+    *   Aaron, in favour. Offering to help.
+    *   Channel #hugo-migration to be setup 
+*   Aaron: The GoodDocs Project toolchain presentation from Aaron
+    *   Aaron has slide deck getting reviewed
+    *   Comments from Rigs in presentation. Good job
+*   Morgan:
+    *   Ongoing with templates
+    *   Incubator - still on back burner
+*   Latest pull request #148
+    *   From Lana
+    *   Simple update of table
+    *   Looks good. Morgan accepted and closed.
+    *   Morgan shared screen and walked through the pull request, demonstrating the new submission template.
+    *   This was very helpful, and Riggs suggested we should set up a training session during one of our meetings for this. (Great idea.)
+*   Aidan offered to do next week’s “Latest pull request”. (This is a good way to get to learn the project.)
+
+
+## **2020-08-27 APEC/EU Timezone**
+
+Present: Jared Morgan, Cameron Shorter, Lana Brindley, Ankita Tripathi, Viraji Ogodapola \
+
+
+Notes:
+
+
+
+*   Information Architecture status (Lana?)
+    *   [https://github.com/orgs/thegooddocsproject/projects/2](https://github.com/orgs/thegooddocsproject/projects/2) (Kanban populated)
+    *   [https://github.com/thegooddocsproject/planning/issues/2](https://github.com/thegooddocsproject/planning/issues/2) (Draft ToC for IA guide)
+    *   Suggestion: We need front page of the website and main README to give a compelling reason to “Get Started” (i.e. Call to action).
+    *   IA Guide needs to be fun and compelling. A real “page turner’ that makes you want to finish it. 
+    *   A couple of minutes per page with maybe one or two questions at the end of each page to move their learning forward.
+    *   [https://twinery.org/](https://twinery.org/) could help us make this experience happen, but only after we get the core content written. The notion of twinery may inspire the output of the IA guide to be less “dry” and more interactive/”less scary”.
+    *   [https://klembot.github.io/chapbook/guide/](https://klembot.github.io/chapbook/guide/) is a toolkit that sits on top of Twine to give it functionality.
+*   Presentations for Write the Docs Australia/India is due 31 Aug
+    *   What presentation(s) should we propose?
+    *   Suggest Lana proposes her own talk for WTD AU/IND 2020 describing the process of working in GSoD and selecting a project and doing it. 
+    *   Maybe shoot for a Lightning Talk spot for the Glossary project.
+    *   Lightning talks for each of the sub-projects (see proposed text above)
+*   Google’s doctype templates
+    *   Meeting on 3 Sept. A Yes/No decision won’t happen till after that.
+*   Shall we approve [processes 2.0](https://github.com/thegooddocsproject/thegooddocsproject.github.io/pull/43)?
+    *   Consider whether these are too tied to GSoD processes.
+    *   +1 in favour of accept current processes - with a further iteration to address comments that have been raised.
+*   Glossary project kickoff this week
+    *   Tech Writer help will be needed in defining [fields in a glossary entry](https://docs.google.com/presentation/d/1fZxe4YRXKfYU5rAjk5GPRNyDRbwqT9NV406jjX8nB4k/edit?ts=5f43b856#slide=id.g94625946e7_1_19)
+    *   Could [https://docs.squiz.net/matrix/version/latest/glossary/index.html](https://docs.squiz.net/matrix/version/latest/glossary/index.html) be used as a way of testing against what the guidelines in the Glossary project prescribe as “best practice”? (Jared)
+*   Website
+    *   Move to Hugo?
+    *   Viraji mentioned she can help with updates in the future if the Docsy/Hugo solution is accepted.
+
+
+## **2020-08-19 US/AU/EU Timezone**
+
+Present: Cameron Shorter, Rigs Caballero, Erin McKean, Naini Khajanchi, Aidan Doherty, Aaron Peters, Derek Ardolf, Morgan Craft 
+
+Notes:
+
+
+
+*   Action: Cameron to put motion to list re store notes in google docs, then copy to git files for archive
+*   Glossaries
+    *   Propose split Glossary project into a separate repository/project (+1 Erin)
+    *   Important to draw line between template for glossary and OSGeo as a test case :) 
+*   Website:
+    *   Action: Erin to send email to the list re Website proposal using Docsy/Hugo/…
+    *   Docsy/Hugo as potential website (Erin has set up an example)
+        *   Easier to set up than Jekyll
+        *   Currently using Jekyll/Slate.
+        *   Derek, likes Hugo/Doxy, being maintained
+        *   Erin: Maybe sub-theming as a template would be helpful
+        *   Rigs: How to build Hugo locally: [https://istio.io/latest/about/contribute/build/](https://meet.google.com/linkredirect?authuser=0&dest=https%3A%2F%2Fistio.io%2Flatest%2Fabout%2Fcontribute%2Fbuild%2F) . Every PR gets a code review. Netlify provides rendered view. Containerized using docker. Reduces requirements. Rigs has extended Hugo, shortcuts, glossary, mouse-over, auto code-testing for examples etc. This is battle tested, stable toolchain.
+    *   Erin will create a pull request for Docsy theme
+    *   Derek: addresses issue #38. Our website could be a good reference site for people following our process.
+    *   Github connection info: [https://github.com/istio/istio.io](https://github.com/istio/istio.io)
+    *   Morgan has jekyll build working locally.
+    *   Morgan will test verify rebase Viraji’s pull request
+    *   Aidan: Suggests separate platform selection from content
+*   Aaron: Toolchain. Putting ideas together, mapping out user journey, 4 phases:
+    *   Project Administration, Drafting, Review, Publishing
+    *   Will ask for review, then share in a week or two
+*   Hacktoberfest
+    *   Call it “Doctoberfest”
+    *   Erin will check with Google Open Source Group, will get back in 2 weeks
+    *   Goal: Have issues, templates to write.
+    *   Swag available
+*   Naini: asks what would be a good place to start getting involved
+    *   Cameron suggests jumping in on one of our subprojects which interests you, links to projects kicking off in [these slides](https://docs.google.com/presentation/d/1dHANSq-zd-n-T6sk-Z3sg2iNI_CQ58JOfipvPpN4G9A/edit#slide=id.g90f9ed8c3f_0_3).
+    *   Rigs, Erin, suggest reaching on our slack asking these questions too.
+
+Agenda:
+
+
+
+*   Intros
+*   Debrief from APEC meeting
+*   [Netlify for branch previews](https://github.com/thegooddocsproject/thegooddocsproject.github.io/issues/37) 
+*   Volunteers for agenda updates and oldest PR updates?
+*   Volunteers for decision log updates and reviews?
+*   Plan to switch the default branch in projects from ‘master’ to ‘main’? See [https://opensource.google/docs/releasing/preparing/#inclusive](https://opensource.google/docs/releasing/preparing/#inclusive)
+*   Hacktoberfest should we register? [https://hacktoberfest.digitalocean.com/](https://hacktoberfest.digitalocean.com/) (+1 Erin 🎃)
+*   Do we want to migrate to Hugo/Docsy from Jekyll/Slate for [https://thegooddocsproject.dev/](https://thegooddocsproject.dev/)? Based on path, need to create minimal viable docs for readme and contributing to [thegooddocsproject/thegooddocsproject.github.io](https://github.com/thegooddocsproject/thegooddocsproject.github.io) (should be an extension of above Netlify conversation)
+
+
+## **2020-08-19 APEC/EU Timezone**
+
+Present: Cameron Shorter, Lana Brindley, Daniel Beck, Ankita Tripathi, Jared Morgan, Viraji Ogodapola \
+
+
+Notes:
+
+
+
+*   Wiki or GDocs for meeting minutes.
+    *   Propose GDocs for main entry. Periodic copy to git file (say once a month or so).
+    *   Git folder would be better than wiki (Strong opinion from Jared) +1 from Daniel, Cameron +1
+*   Season of Docs proposals:
+    *   Lana/Jared/Viraji are proposing to switch Lana’s Season of Docs project to being her IA Guide proposal (instead of Template of Templates proposal)
+    *   Lana explains her IA guide aligns closely with Cameron’s original definition of “Template of Templates”.
+    *   **Action**: Jared to request SoD admin to switch project registered. (_Sent, and awaiting response from Kass_)
+    *   Critical paths: [https://docs.google.com/document/d/1Ym1J031pkYZC6_XBQCRl4TmX98S9O3xu2I7zQjRK6o8/edit?usp=sharing](https://docs.google.com/document/d/1Ym1J031pkYZC6_XBQCRl4TmX98S9O3xu2I7zQjRK6o8/edit?usp=sharing) 
+    *   Design Implications:
+        *   IA Guide
+            *   Setting up workflows for reader to get to list of templates
+            *   Considering plugin, maybe start with Google form to iframe
+            *   Research [https://twinery.org/](https://twinery.org/)
+        *   Base Template
+            *   Deliver as top level template in repo
+            *   Companion doc on site -> maybe point to repo (if not too scary)
+    *   Note: Lana has started already, despite we are only in the “getting to know phase of Season of Docs”. Extra kudos, and brownie points.
+    *   **Action**: Viraji granted Member access by Jared to the [https://github.com/orgs/thegooddocsproject/projects/2](https://github.com/orgs/thegooddocsproject/projects/2) Kanban to actively assist with GSoD tasks.
+    *   Viraji to make a start at working on Base Template, starting off from Cameron’s doc and Lana’s initial proposal at:
+        *   [Doc Framework](https://docs.google.com/document/d/1sPaVeFQFEqUs0w0sbvvWz1yW3rZd7Lba2_hNheQG25Y/edit) - notes and links (Cameron’s)
+        *   [Template for Templates - Base Template](https://docs.google.com/document/d/1h-KCHxc0exhhjH8XrOTSlW_MkG6GNvzVx2BJXo9C4Hs/edit#heading=h.vz856943kz3s) (Lana’s proposal)
+*   Google Templates:
+    *   Cameron is pushing this inside Google, might get a big dump from Google in ~ 2 to 4 weeks that will need to be edited.
+*   Glossary:
+    *   Open Geospatial Consortium (standards body) has offered to have us write a blog post about our Glossary project. Ankita has offered to write it. We can base it on [Glossary management across domains](https://docs.google.com/document/d/1Fjrl34ErnYammel9WmvXJ3rMWFANjoSiiGyyNSYOXUg/edit) manifesto. Add Cameron as co-author to add street credibility (as Cameron has been quite deeply involved in these communities.) Action on Ankita to write draft, Cameron to review.
+    *   [Poll for kickoff meeting](https://doodle.com/poll/6uwxyngtse4rzxsk?utm_campaign=poll_added_participant_admin&utm_medium=email&utm_source=poll_transactional&utm_content=gotopoll-cta#table) currently being voted on.
+*   Kanbans
+    *   Probably set up new board for Glossary project, with sub epics in there.
+*   Website
+    *   Viraji to attend to pull request comments, commit and request for review again. \
+[https://github.com/thegooddocsproject/thegooddocsproject.github.io/issues/14](https://github.com/thegooddocsproject/thegooddocsproject.github.io/issues/14)   \
+
+
+Agenda:
+
+
+
+*   Logistics re setting up IA and Templates initiatives. (Lana)
+*   Logistics re kickoff for GeoLexicon. Should build a kickoff slidedeck with owners per slide / work scope.
+*   Should we [update our tagline](https://github.com/thegooddocsproject/thegooddocsproject.github.io/pull/39)? Erin, Felicity, Rigs voted 0 on this.
+*   
+
+
+## **2020-08-12 US/AU/EU Timezone**
+
+Present: Cameron Shorter, Alyssa Rock, Lana Brindley, Morgan Craft, Carole Baden
+
+Agenda:
+
+
+
+*   Introductions
+*   Debrief from 
+*   Debrief from Write the Docs Portland
+*   Round the room update on status
+
+Notes:
+
+
+
+*   GSoD:
+    *   Planning underway, the GSoD projects are focused mostly on making the templates more useful: base template, IA Guide, auditing.
+    *   Kanban board: https://github.com/orgs/thegooddocsproject/projects/2
+    *   Planning doc: https://docs.google.com/document/d/1Ym1J031pkYZC6_XBQCRl4TmX98S9O3xu2I7zQjRK6o8/edit?usp=sharing
+*   Write the Docs Portland: Led by Alyssa, Clarence, Derek
+    *   Help on style guide templates
+    *   Lots of feedback
+    *   20 or so people have joined slack channel
+    *   Lots of examples templates
+    *   Plan to push into incubator
+    *   Clarence suggested one day hackathon for Chronologue fake project (a time machine project). Need a way to create good examples of templates. Fake project is better than exemplar project which may change over time, or creates tension between projects.
+*   Morgan, auditing issues to find tags
+    *   28 labels: Decisions and Improvement used a lot
+    *   Good First Time issue
+    *   Contributor guide: We should state how should you use labels
+        *   Morgan will update this
+    *   Next to focus Incubation Process
+*   GeoLexicon project: [Manifesto for cross-domain glossary management](https://docs.google.com/document/d/1Fjrl34ErnYammel9WmvXJ3rMWFANjoSiiGyyNSYOXUg/edit)
+*   Aaron: Tool Chain
+    *   Putting together thoughts
+    *   Wants to reach out to Derek
+
+Summary of current initiatives: For August - December 2020, the following initiatives are being targeted, mostly by volunteer tech writers from the community:
+
+
+
+*   [Refine best practices templates](https://docs.google.com/document/d/1h-KCHxc0exhhjH8XrOTSlW_MkG6GNvzVx2BJXo9C4Hs/), starting with a template for templates. (This will have a tech writer sponsored by Google’s Season of Docs.)
+*   Develop an [information architecture guide](https://docs.google.com/document/d/1JaiEJnSN0-5VSA2xYPzS1XrUjdzau3m4DwIeZd4EfOo/).
+*   Develop an [docs audit framework](https://docs.google.com/document/d/1e6Jc6zh-aMiEKP3BCRb5IVy4Y_FCzugYINeMcJqO9ds/).
+*   Run a [cross-domain management of glossaries](https://docs.google.com/document/d/1Fjrl34ErnYammel9WmvXJ3rMWFANjoSiiGyyNSYOXUg/) pilot.
+*   Build a [how-to for customizing a style guide](https://docs.google.com/document/d/1HxtaiayAJZvF0ZfNjLvRH3vYMvGTEki_TK8hFilQNJ0/)
+
+And possibly:
+
+
+
+*   [Implementing a style guide in tools](https://docs.google.com/document/d/10A9CuSiPTtSV6zseNNZN3l8Chs6wfDCqTiO8ur-tcDY/)
+*   [Integrate doc tool chains](https://docs.google.com/document/d/1AI-i1LZUouds0lWmAoLkqff63IANokTBQ_OEgiJDENQ/)
+*   Convert doc template formats from our markdown to other wiki formats
+
+The big picture ideas: [Tech Writer Patterns and Tasks](https://docs.google.com/document/d/1Uo3Rcc-rRaN4kmJpqwtUaVRJmDbYI4TkwjuNWNuBu9A/edit)
+
+Erin's Write the Docs presentation about The Good Docs Project: [Documentation Templates for Fun & Profit with Erin McKean](https://www.youtube.com/watch?v=FaJIAorSb34)
+
+
+## **2020-08-12 APEC/EU Timezone**
+
+Present: Cameron Shorter, Jared Morgan, Ankita Tripathi, Viraji Ogodapola, Lana Brindley, Kat Christofer, Daniel Beck
+
+Agenda:
+
+
+
+*   Round the room update on status
+    *   Templates update
+    *   GeoLexicon update
+
+Notes: 
+
+
+
+*   Lana walked through [GSoD 2020 - Information & Project Plan](https://docs.google.com/document/d/1Ym1J031pkYZC6_XBQCRl4TmX98S9O3xu2I7zQjRK6o8/edit#heading=h.806v33101fbw)
+*   Lana has set up [Kan Ban](https://github.com/orgs/thegooddocsproject/projects/2) for GSoD and related projects
+*   [Pull request for web site from Viraji](https://github.com/thegooddocsproject/thegooddocsproject.github.io/pull/35). Daniel will look into working out how to build readthedocs locally.
+*   Cameron will be giving presentation to Tech Comm NZ tomorrow about [Tech writing patterns and anti-patterns](https://docs.google.com/presentation/d/1yFJ2WL-l8O1vnNR67bFfmzHu6tyJjtkJD-cSyH3mNes/edit#slide=id.p) 
+*   Cameron one step further along getting Templates from Google into the open - have been asked to write a business case.
+
+
+## **2020-08-05 US/EU Timezone**
+
+Present: Cameron Shorter, Alyssa Rock, Aaron Peters, Rigs Caballero, Derek Ardolf
+
+Notes: 
+
+
+
+*   Glossary
+    *   Rigs suggested use Pandoc
+*   Templates
+    *   Derek interested creating a template publishing toolchain.
+    *   Rigs suggest using Pandoc
+    *   Derek thinking about doing this in Write The Docs - Portland
+    *   Suggest defining howto use pandoc
+    *   Suggest giving back to pandoc if needed
+    *   Aaron volunteering to help out. Suggests Chris might want to help.
+    *   Rigs offering to do a code review
+*   Publishing tools: Doxy, Hugo, 
+*   Aaron: Working with Chris to detail out a tool(chain) to help ease the learning curve for new contributors while still satisfying all the requirements of the project (e.g. version management in Git)
+    *   The first step will be outlining a “typical” documentation process. Once we identify the steps and their participants, we can examine how they’re accomplished today, and try to find gaps/pain points.
+*   Rigs/Cameron discussed how we can move Google forward. (Likely delays being anticipated for ~ 4+ weeks)
+
 ## 2020-07-29 US/AU Timezone
 Present:   
 Agenda: 
