@@ -2,6 +2,7 @@
 | Raised     | Motion | Status  | Comments |
 | :--------- | :----- | :------ | :------- |
 | YYYY-MM-DD | [Title](https://link.to.email) | [Passed](https://link.to.email)/ [Failed](https://link.to.email)/ Pending/Postponed YYYY-MM-DD | Comments (Optional)
+| 2020-08-31 | [Approve Processes 2.0](https://github.com/thegooddocsproject/thegooddocsproject.github.io/pull/43) | Approved by PSC members + number of community members |
 | 2020-08-20 | [Meeting minutes to be edited in Google Docs, periodically archived in wiki](https://thegooddocsproject.groups.io/g/main/topic/motion_meeting_notes/76296935?p=,,,20,0,0,0::recentpostdate%2Fsticky,,,20,2,0,76296935) | [Passed](https://thegooddocsproject.groups.io/g/main/topic/motion_meeting_notes/76296935?p=,,,20,0,0,0::recentpostdate%2Fsticky,,,20,2,0,76296935) | 
 | 2020-05-19 | [Create standing weekly agenda item to discuss the oldest PR](https://thegooddocsproject.groups.io/g/main/message/337) | Passed | 
 | 2020-05-18 | [Create 1 Password for Open Source account](https://thegooddocsproject.groups.io/g/main/message/336) | Passed | 
