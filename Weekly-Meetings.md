@@ -1,5 +1,5 @@
 As of July 2020, we have two weekly video meetings, split half a day apart:
-* APEC/EU friendly [10:30 Wed UTC](https://www.timeanddate.com/worldclock/meetingdetails.html?hour=10&min=30&sec=0&p1=22&p2=47&p3=240&p4=241&p5=44&p6=389&p7=37&p8=136&p9=179) (Wed evening in Australia, Wed afternoon in India/Sri Lanka, Wed lunch in Europe/Africa, very early morning in Americas)
+* APEC/EU friendly [07:00 UTC](https://www.timeanddate.com/worldclock/meetingdetails.html?hour=7&min=0&sec=0&p1=22&p2=47&p3=240&p4=241&p5=44&p6=389&p7=37&p8=136&p9=179) Tuesday, once a fortnight: (evening in Australia, lunch in India/Sri Lanka, morning in Europe/Africa, past midnight in Americas)
 * AU/US/EU friendly [21:00 Thu UTC](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2020&month=5&day=20&hour=21&min=0&sec=0&p1=240&p2=136&p3=179&p4=224). (**Thu** morning in Australia, Wed night in Europe/Africa, Wed afternoon in the Americas.)
 
 Running notes are kept [here](https://docs.google.com/document/d/13xr5PLMMqm6Rz_yXzxl5WMOwY9H6liB1abU_i0-ws60/edit#heading=h.cznesotejxe8), then archived below.
