@@ -1,0 +1,51 @@
+We can use this space to brainstorm the items for possible inclusion to the project's inaugural release. Working Groups should feel free to edit within their own sections and add to or refine the items listed there.
+
+* Project Steering Committee
+
+| Goal | Description | Priority |
+| Test out and develop paired writing models | | |
+| Release process and project management | | |
+| Create working group leaders guide | | |
+| Create vice chair role | | |
+| CoC committee role expansion and training | | |
+| Improve review process | | |
+| Member Turnover | How to handle situations where community members become inactive on their project and someone wants to take over | |
+| Cross-WG Dependency | How to handle working group dependencies (when one working group need something from another working group or wants to help) | |
+| Define core user base | Agree on who our core user base/audience should be | |
+| Research how we can meet our target audience better | | |
+| Start reaching out to dev groups | | |
+| Promotional Slide Deck | Create a slide deck that can be run at dev conferences and meetups | |
+
+* Base Template
+
+| Goal | Description | Priority |
+
+* Chronologue
+
+| Goal | Description | Priority |
+
+* Community Docs
+
+| Goal | Description | Priority |
+| Have a template release | | |
+| Make a final decision about versioning | | |
+| Define "Core Templates" | Suggestion: Use Docs for Developers as our guide for what is core; maybe even integrate into our content strategy | |
+| Build our style guide for templates | | |
+| Consider expanding template contributing process to guides and curriculum | | |
+| Develop guidelines for handoff from templateers to Chronologuers | | |
+
+* Content Strategy
+
+| Goal | Description | Priority |
+
+* Doc Tools
+
+| Goal | Description | Priority |
+
+* Glossaries
+
+| Goal | Description | Priority |
+
+* The Good Docs Project Blog
+
+| Goal | Description | Priority |
