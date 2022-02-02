@@ -37,10 +37,15 @@ We can use this space to brainstorm the items for possible inclusion to the proj
 * Content Strategy
 
 | Goal | Description | Priority |
+| Conduct User Research | Design a questionnaire/survey to gauge user wants. | |
+| Outreach Program | Identify outlets/communities to initiate contact with. | |
+| Create a Newsletter | Outline the contents of a newsletter, informed by User Research, and draft an initial copy to be distributed as indicated by the Outreach Program | |
 
 * Doc Tools
 
 | Goal | Description | Priority |
+| Working Group Vision | Based on a recent pivot, revise the WG's vision statement. | |
+| "Good Docs-Compatible" Specification | Create guidance to describe any requirements for external solutions to be compatible with/able to use our product outputs. | |
 
 * Glossaries
 
