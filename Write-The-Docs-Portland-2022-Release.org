@@ -15,14 +15,17 @@ We can use this space to brainstorm the items for possible inclusion to the proj
 | Research how we can meet our target audience better | | |
 | Start reaching out to dev groups | | |
 | Promotional Slide Deck | Create a slide deck that can be run at dev conferences and meetups | |
-
-* Base Template
-
-| Goal | Description | Priority |
+| Identify current community pain points | | |
+| Decide on communication/promotion strategy | Create new role(s) if necessary | |
 
 * Chronologue
 
 | Goal | Description | Priority |
+| Build mock chronologue tool | | |
+| Design high-fidelity prototype | UX Team | |
+| Create MVP version of API | | |
+| Identify documentation needs and IA | Including whether templates exist for them | |
+| Research potential doc tools setup | | |
 
 * Community Docs
 
@@ -46,11 +49,27 @@ We can use this space to brainstorm the items for possible inclusion to the proj
 | Goal | Description | Priority |
 | Working Group Vision | Based on a recent pivot, revise the WG's vision statement. | |
 | "Good Docs-Compatible" Specification | Create guidance to describe any requirements for external solutions to be compatible with/able to use our product outputs. | |
+| Detail interoperability guidelines | | |
+| Consider content re-use in the context of the tools | | |
 
 * Glossaries
 
 | Goal | Description | Priority |
+| Create a roadmap for the project | | |
+| Draft the standard format for publishing glossaries | | |
 
 * The Good Docs Project Blog
 
 | Goal | Description | Priority |
+| Set up social media outlets | | |
+| Create 5 posts by WTD Portland | | |
+
+* Templates
+
+| Goal | Description | Priority |
+| Create organization schema for templates | | |
+| Create P1 templates | | |
+| Create P2 templates | | |
+| Create cirriculum | | |
+| Create guides | | |
+| Determine "confidence levels" for templates | | |
