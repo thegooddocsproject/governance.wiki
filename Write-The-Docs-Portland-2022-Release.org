@@ -25,7 +25,7 @@ We can use this space to brainstorm the items for possible inclusion to the proj
 | Design high-fidelity prototype | UX Team | |
 | Create MVP version of API | | |
 | Identify documentation needs and IA | Including whether templates exist for them | |
-| Research potential doc tools setup | | |
+| Research potential doc tools setup | We will probably use a Hugo & Docsy setup to test drive the doctools' group material. In the mean time, we will start drafting documentation using Markdown based on the templates that are ready for QA. | |
 
 * Community Docs
 
