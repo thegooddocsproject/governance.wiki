@@ -16,74 +16,74 @@ Please take a look at the section below for your WG and update it as follows:
 
 * Project Steering Committee
 
-| Goal | Description | Priority |
-| Test out and develop paired writing models | | |
-| Release process and project management | | |
-| Create working group leaders guide | | |
-| Create vice chair role | | |
-| CoC committee role expansion and training | | |
-| Improve review process | | |
-| Member Turnover | How to handle situations where community members become inactive on their project and someone wants to take over | |
-| Cross-WG Dependency | How to handle working group dependencies (when one working group need something from another working group or wants to help) | |
-| Define core user base | Agree on who our core user base/audience should be | |
-| Research how we can meet our target audience better | | |
-| Start reaching out to dev groups | | |
-| Promotional Slide Deck | Create a slide deck that can be run at dev conferences and meetups | |
-| Identify current community pain points | | |
-| Decide on communication/promotion strategy | Create new role(s) if necessary | |
+| Goal | Description | Priority | Status |
+| Test out and develop paired writing models | | | |
+| Release process and project management | | | |
+| Create working group leaders guide | | | |
+| Create vice chair role | | | |
+| CoC committee role expansion and training | | | |
+| Improve review process | | | |
+| Member Turnover | How to handle situations where community members become inactive on their project and someone wants to take over | | |
+| Cross-WG Dependency | How to handle working group dependencies (when one working group need something from another working group or wants to help) | | |
+| Define core user base | Agree on who our core user base/audience should be | | |
+| Research how we can meet our target audience better | | | |
+| Start reaching out to dev groups | | | |
+| Promotional Slide Deck | Create a slide deck that can be run at dev conferences and meetups | | |
+| Identify current community pain points | | | |
+| Decide on communication/promotion strategy | Create new role(s) if necessary | | |
 
 * Chronologue
 
-| Goal | Description | Priority |
-| Build mock chronologue tool |We'll build the mock tool once we have the high-fidelity prototype. Probably after the Portland conference. | |
-| Design high-fidelity prototype | UX Team tests and iterates constantly. Prototype should be finished before Portland| High - In progress|
-| Create MVP version of API | Ian did most of the work for this task. We have an API that works, but we still need to figure out where to host it, so it's accessible on the web.  | High - Finished |
-| Identify documentation needs and IA | Including whether templates exist for them | |
-| Research potential doc tools setup | We will probably use a Hugo & Docsy setup to test drive the doctools' group material. In the meantime, we will start drafting documentation using Markdown based on the templates that are ready for QA. | |
+| Goal | Description | Priority | Status | |
+| Build mock chronologue tool |We'll build the mock tool once we have the high-fidelity prototype. Probably after the Portland conference. | | |
+| Design high-fidelity prototype | UX Team tests and iterates constantly. Prototype should be finished before Portland| High - In progress | |
+| Create MVP version of API | Ian did most of the work for this task. We have an API that works, but we still need to figure out where to host it, so it's accessible on the web.  | High - Finished | |
+| Identify documentation needs and IA | Including whether templates exist for them | | |
+| Research potential doc tools setup | We will probably use a Hugo & Docsy setup to test drive the doctools' group material. In the meantime, we will start drafting documentation using Markdown based on the templates that are ready for QA. | | |
 
 * Community Docs
 
-| Goal | Description | Priority |
-| Have a template release | | |
-| Make a final decision about versioning | | |
-| Define "Core Templates" | Suggestion: Use Docs for Developers as our guide for what is core; maybe even integrate into our content strategy | |
-| Build our style guide for templates | | |
-| Consider expanding template contributing process to guides and curriculum | | |
-| Develop guidelines for handoff from templateers to Chronologuers | | |
+| Goal | Description | Priority | Status |
+| Have a template release | | | |
+| Make a final decision about versioning | | | |
+| Define "Core Templates" | Suggestion: Use Docs for Developers as our guide for what is core; maybe even integrate into our content strategy | | |
+| Build our style guide for templates | | | |
+| Consider expanding template contributing process to guides and curriculum | | | |
+| Develop guidelines for handoff from templateers to Chronologuers | | | |
 
 * Content Strategy
 
-| Goal | Description | Priority |
-| Conduct User Research | Design a questionnaire/survey to gauge user wants. | |
-| Outreach Program | Identify outlets/communities to initiate contact with. | |
-| Create a Newsletter | Outline the contents of a newsletter, informed by User Research, and draft an initial copy to be distributed as indicated by the Outreach Program | |
+| Goal | Description | Priority | Status |
+| Conduct User Research | Design a questionnaire/survey to gauge user wants. | | |
+| Outreach Program | Identify outlets/communities to initiate contact with. | | |
+| Create a Newsletter | Outline the contents of a newsletter, informed by User Research, and draft an initial copy to be distributed as indicated by the Outreach Program | | |
 
 * Doc Tools
 
-| Goal | Description | Priority |
-| Working Group Vision | Based on a recent pivot, revise the WG's vision statement. | |
-| "Good Docs-Compatible" Specification | Create guidance to describe any requirements for external solutions to be compatible with/able to use our product outputs. | |
-| Detail interoperability guidelines | | |
-| Consider content re-use in the context of the tools | | |
+| Goal | Description | Priority | Status |
+| Working Group Vision | Based on a recent pivot, revise the WG's vision statement. | | |
+| "Good Docs-Compatible" Specification | Create guidance to describe any requirements for external solutions to be compatible with/able to use our product outputs. | | |
+| Detail interoperability guidelines | | | |
+| Consider content re-use in the context of the tools | | | |
 
 * Glossaries
 
-| Goal | Description | Priority |
-| Create a roadmap for the project | | |
-| Draft the standard format for publishing glossaries | | |
+| Goal | Description | Priority | Status |
+| Create a roadmap for the project | | | |
+| Draft the standard format for publishing glossaries | | | |
 
 * The Good Docs Project Blog
 
-| Goal | Description | Priority |
-| Set up social media outlets | | |
-| Create 5 posts by WTD Portland | | |
+| Goal | Description | Priority | Status |
+| Set up social media outlets | | | |
+| Create 5 posts by WTD Portland | | | |
 
 * Templates
 
-| Goal | Description | Priority |
-| Create organization schema for templates | | |
-| Create P1 templates | | |
-| Create P2 templates | | |
-| Create cirriculum | | |
-| Create guides | | |
-| Determine "confidence levels" for templates | | |
+| Goal | Description | Priority | Status |
+| Create organization schema for templates | | | |
+| Create P1 templates | | | |
+| Create P2 templates | | | |
+| Create cirriculum | | | |
+| Create guides | | | |
+| Determine "confidence levels" for templates | | | |
