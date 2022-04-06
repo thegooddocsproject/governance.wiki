@@ -1,5 +1,19 @@
 We can use this space to brainstorm the items for possible inclusion to the project's inaugural release. Working Groups should feel free to edit within their own sections and add to or refine the items listed there.
 
+#+BEGIN_QUOTE
+*Working Group leaders!*
+
+Please take a look at the section below for your WG and update it as follows:
+
+1. Scan the list of existing items and:
+  1. Confirm that all the items capture there accurately describe initiatives for your WG, removing them if not, and;
+  1. Add any initiatives you know of that are missing.
+1. Ensure each initiative/goal has at least a sentence-long summary, although more is permissible. Feel free also to link to any GitHub issues, kanban boards, or other tools you're using to manage the details/status of the items.
+1. Provide each item a numerical Priority of 1 through 4, with priority 1 being the highest, and 4 the lowest.
+1. Re-order the rows with the most important item (as determined by your internal discussion) first, and the rest in order of descreasing priority.
+1. Finally, look at the prioritized list of initiatives, and draw a line (literally and figuratively) between the items you feel comfortable committing to for the Portland release, as well as any you'd like to target as stretch goals. The rest can remain on this page, as they'll form the start of our backlog once we migrate to GitLab.
+#+END_QUOTE
+
 * Project Steering Committee
 
 | Goal | Description | Priority |
