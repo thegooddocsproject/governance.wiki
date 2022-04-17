@@ -78,7 +78,7 @@ Please take a look at the section below for your WG and update it as follows:
 
 | Goal | Description | Priority | Status |
 | New issue template | Create an issue template we can use to build out the work for new templates | 1 | Nearly done |
-| Create project board for templates | Done: https://github.com/thegooddocsproject/templates/projects/1 | 1 | Complete |
+| Create project board for templates | Done: [[https://github.com/thegooddocsproject/templates/projects/1][Templates Project Board]] | 1 | Complete |
 | Handoff from templateers to Chronologuers | Need to develop guidelines | 2 | In discussion |
 | Create organization schema for templates | We agreed to create template packs | 1 | In progress; will complete after Portland |
 | Style guide | Build our style guide for templates | 2 | Will do after Portland |
