@@ -40,7 +40,7 @@ Please take a look at the section below for your WG and update it as follows:
 * Community Docs
 
 | Goal | Description | Priority | Status |
-| Tutorial template | Merge in the final draft of the Tutorial template | 1 | Nearly done |
+| Tutorial template | Merge in the final draft of the Tutorial template | 1 | Complete |
 | Git onboarding | Expand our Git training to the rest of the project | 2 | Nearly done |
 | Bug issue template | Merge in the final draft of the bug issue template | 2 | Blocked; won't make it in |
 | Changelog template | Begin drafting template | 3 | In progress |
