@@ -68,10 +68,7 @@ Please take a look at the section below for your WG and update it as follows:
 * Doc Tools
 
 | Goal | Description | Priority | Status |
-| Working Group Vision | Based on a recent pivot, revise the WG's vision statement. | | |
-| "Good Docs-Compatible" Specification | Create guidance to describe any requirements for external solutions to be compatible with/able to use our product outputs. | | |
-| Detail interoperability guidelines | | | |
-| Consider content re-use in the context of the tools | | | |
+| GitLab migration plan | Define our project roles, permissions, and repository structure | High | In progress; creating an RFC |
 
 * Glossaries
 
