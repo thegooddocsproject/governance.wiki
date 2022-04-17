@@ -17,20 +17,12 @@ Please take a look at the section below for your WG and update it as follows:
 * Project Steering Committee
 
 | Goal | Description | Priority | Status |
-| Test out and develop paired writing models | | | |
-| Release process and project management | | | |
-| Create working group leaders guide | | | |
-| Create vice chair role | | | |
-| CoC committee role expansion and training | | | |
-| Improve review process | | | |
-| Member Turnover | How to handle situations where community members become inactive on their project and someone wants to take over | | |
-| Cross-WG Dependency | How to handle working group dependencies (when one working group need something from another working group or wants to help) | | |
-| Define core user base | Agree on who our core user base/audience should be | | |
-| Research how we can meet our target audience better | | | |
-| Start reaching out to dev groups | | | |
-| Promotional Slide Deck | Create a slide deck that can be run at dev conferences and meetups | | |
-| Identify current community pain points | | | |
-| Decide on communication/promotion strategy | Create new role(s) if necessary | | |
+| Create co-chair role | We're going to experiment with having co-chairs | 1 | Complete |
+| Paired writing | Test out and develop paired writing models in working groups | 2 | Community docs is using this model |
+| Release process and project management | See template lead updates | 1 | In progress |
+| Code of Conduct committee | CoC committee role expansion and training | 2 | In discussion; will defer to after Portland |
+| Define core user base | See Content Strategy | 1 | In progress |
+| Promotional Slide Deck | See Content Strategy | 2 | In progress |
 
 * Chronologue
 
@@ -90,4 +82,5 @@ Please take a look at the section below for your WG and update it as follows:
 | Handoff from templateers to Chronologuers | Need to develop guidelines | 2 | In discussion |
 | Create organization schema for templates | We agreed to create template packs | 1 | In progress; will complete after Portland |
 | Style guide | Build our style guide for templates | 2 | Will do after Portland |
+| Improve review process | Figure out how to speed up the review process | 2 | In discussion; will complete after Portland |
 | Make a final decision about versioning | | | |
