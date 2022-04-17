@@ -48,12 +48,15 @@ Please take a look at the section below for your WG and update it as follows:
 * Community Docs
 
 | Goal | Description | Priority | Status |
-| Have a template release | | | |
-| Make a final decision about versioning | | | |
-| Define "Core Templates" | Suggestion: Use Docs for Developers as our guide for what is core; maybe even integrate into our content strategy | | |
-| Build our style guide for templates | | | |
-| Consider expanding template contributing process to guides and curriculum | | | |
-| Develop guidelines for handoff from templateers to Chronologuers | | | |
+| Tutorial template | Merge in the final draft of the Tutorial template | High | Nearly done |
+| Git onboarding | Expand our Git training to the rest of the project | Medium | Nearly done |
+| Bug issue template | Merge in the final draft of the bug issue template | Medium | Blocked; won't make it in |
+| Changelog template | Begin drafting template | Medium | In progress |
+| Contributing guide template | Begin drafting template | Medium | In progress |
+| README template | Begin drafting template | Medium | In progress |
+| Our Team template | Submit for community review | Medium | In community review phase |
+| Code of Conduct template | Begin drafting template | Medium | Nearly ready for community review |
+
 
 * Content Strategy
 
@@ -82,12 +85,12 @@ Please take a look at the section below for your WG and update it as follows:
 | Set up social media outlets | | | |
 | Create 5 posts by WTD Portland | | | |
 
-* Templates
+* Template leads
 
 | Goal | Description | Priority | Status |
-| Create organization schema for templates | | | |
-| Create P1 templates | | | |
-| Create P2 templates | | | |
-| Create cirriculum | | | |
-| Create guides | | | |
-| Determine "confidence levels" for templates | | | |
+| New issue template | Create an issue template we can use to build out the work for new templates | High | Nearly done |
+| Create project board for templates | Done: https://github.com/thegooddocsproject/templates/projects/1 | High | Complete |
+| Handoff from templateers to Chronologuers | Need to develop guidelines | Medium | In discussion |
+| Create organization schema for templates | We agreed to create template packs | Medium | In progress; will complete after Portland |
+| Style guide | Build our style guide for templates | Medium | Will do after Portland |
+| Make a final decision about versioning | | | |
