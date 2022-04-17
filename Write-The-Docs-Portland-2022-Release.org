@@ -48,14 +48,14 @@ Please take a look at the section below for your WG and update it as follows:
 * Community Docs
 
 | Goal | Description | Priority | Status |
-| Tutorial template | Merge in the final draft of the Tutorial template | High | Nearly done |
-| Git onboarding | Expand our Git training to the rest of the project | Medium | Nearly done |
-| Bug issue template | Merge in the final draft of the bug issue template | Medium | Blocked; won't make it in |
-| Changelog template | Begin drafting template | Medium | In progress |
-| Contributing guide template | Begin drafting template | Medium | In progress |
-| README template | Begin drafting template | Medium | In progress |
-| Our Team template | Submit for community review | Medium | In community review phase |
-| Code of Conduct template | Begin drafting template | Medium | Nearly ready for community review |
+| Tutorial template | Merge in the final draft of the Tutorial template | 1 | Nearly done |
+| Git onboarding | Expand our Git training to the rest of the project | 2 | Nearly done |
+| Bug issue template | Merge in the final draft of the bug issue template | 2 | Blocked; won't make it in |
+| Changelog template | Begin drafting template | 3 | In progress |
+| Contributing guide template | Begin drafting template | 3 | In progress |
+| README template | Begin drafting template | 3 | In progress |
+| Our Team template | Submit for community review | 4 | In community review phase |
+| Code of Conduct template | Begin drafting template | 3 | Nearly ready for community review |
 
 
 * Content Strategy
@@ -68,7 +68,7 @@ Please take a look at the section below for your WG and update it as follows:
 * Doc Tools
 
 | Goal | Description | Priority | Status |
-| GitLab migration plan | Define our project roles, permissions, and repository structure | High | In progress; creating an RFC |
+| GitLab migration plan | Define our project roles, permissions, and repository structure | 1 | In progress; creating an RFC |
 
 * Glossaries
 
@@ -85,9 +85,9 @@ Please take a look at the section below for your WG and update it as follows:
 * Template leads
 
 | Goal | Description | Priority | Status |
-| New issue template | Create an issue template we can use to build out the work for new templates | High | Nearly done |
-| Create project board for templates | Done: https://github.com/thegooddocsproject/templates/projects/1 | High | Complete |
-| Handoff from templateers to Chronologuers | Need to develop guidelines | Medium | In discussion |
-| Create organization schema for templates | We agreed to create template packs | Medium | In progress; will complete after Portland |
-| Style guide | Build our style guide for templates | Medium | Will do after Portland |
+| New issue template | Create an issue template we can use to build out the work for new templates | 1 | Nearly done |
+| Create project board for templates | Done: https://github.com/thegooddocsproject/templates/projects/1 | 1 | Complete |
+| Handoff from templateers to Chronologuers | Need to develop guidelines | 2 | In discussion |
+| Create organization schema for templates | We agreed to create template packs | 1 | In progress; will complete after Portland |
+| Style guide | Build our style guide for templates | 2 | Will do after Portland |
 | Make a final decision about versioning | | | |
