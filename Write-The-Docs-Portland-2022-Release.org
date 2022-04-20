@@ -24,6 +24,11 @@ Please take a look at the section below for your WG and update it as follows:
 | Define core user base | See Content Strategy | 1 | In progress |
 | Promotional Slide Deck | See Content Strategy | 2 | In progress |
 
+* Business Case
+
+| Goal | Description | Priority | Status |
+| | | | |
+
 * Chronologue
 
 | Goal | Description | Priority | Status |
