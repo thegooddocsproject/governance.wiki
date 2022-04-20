@@ -62,6 +62,18 @@ Please take a look at the section below for your WG and update it as follows:
 | Outreach Program | Identify outlets/communities to initiate contact with. | | |
 | Create a Newsletter | Outline the contents of a newsletter, informed by User Research, and draft an initial copy to be distributed as indicated by the Outreach Program | | |
 
+* Docs Advocacy & Education
+
+| Goal | Description | Priority | Status |
+| Queue 5 posts by WTD Portland | Writing and editing enough ready-to-publish material to create the touchstones we need as we encourage people to write and edit for the blog | 1 | In progress |
+| Have blog template ready | Making sure the Hugo template for the blog is ready to handle the various styles, parameters, and situations we current anticipate and specified in [[https://github.com/thegooddocsproject/request-for-comment/blob/main/Accepted-RFCs/RFC-002-procope-blog.md][RFC-002]] | 1 | Done |
+| Begin publishing in two-week interval by May | Our goal for the first six months of the blog is to sustain biweekly publication. After a few months of sustained output, we can evaluate our rhythm. | 1 | Awaiting posts |
+| Set up social media outlets | Still need to set up, and will likely shift that to community management rather than keeping it in the scope of the blog/video group | 2 | Not focused on |
+| *Post-Portland Items* | /We'll be working on these concurrently or directly after the above items, but we're not pushing for them to be done in time for Portland/ | | |
+| Queue next 5 posts | We want to keep a queue going, to make sure we have content—but not to the point where our queue is too large and articles take months to publish | | |
+| Evaluate process & cadence | The first few articles will tell us a lot about what we're doing right, what opporitunities would could pursue, and what we could do to improve | | |
+| Cultivate an editorial team | A volunteer periodical needs people who can float in and out, able to take on small writing or editing elements. In particular, we need to do that in a way where interested people can learn our process and also suggest new ways of thinking about what we're doing and how we're doing it | | |
+
 * Doc Tools
 
 | Goal | Description | Priority | Status |
@@ -72,12 +84,6 @@ Please take a look at the section below for your WG and update it as follows:
 | Goal | Description | Priority | Status |
 | Create a roadmap for the project | | | |
 | Draft the standard format for publishing glossaries | | | |
-
-* The Good Docs Project Blog
-
-| Goal | Description | Priority | Status |
-| Set up social media outlets | | | |
-| Create 5 posts by WTD Portland | | | |
 
 * Template leads
 
