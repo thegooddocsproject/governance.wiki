@@ -18,7 +18,7 @@ Please take a look at the section below for your WG and update it as follows:
 
 | Goal | Description | Priority | Status |
 | Create co-chair role | We're going to experiment with having co-chairs | 1 | Complete |
-| Paired writing | Test out and develop paired writing models in working groups | 2 | Complete; Community docs is using this model |
+| Paired writing | Test out and develop paired writing models in working groups | 2 | Complete; EMEA-APAC and Community docs is using this model |
 | Release process and project management | See template lead updates | 1 | In progress |
 | Code of Conduct committee | CoC committee role expansion and training | 2 | In discussion; will defer until after Portland |
 | Define core user base | See Content Strategy | 1 | In progress |
