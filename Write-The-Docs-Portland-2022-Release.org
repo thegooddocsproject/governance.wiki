@@ -84,8 +84,10 @@ Please take a look at the section below for your WG and update it as follows:
 * Glossaries
 
 | Goal | Description | Priority | Status |
-| Create a roadmap for the project | | | |
-| Draft the standard format for publishing glossaries | | | |
+| Create a roadmap and website for shared-glossaries | See https://thegooddocsproject.dev/docs/glossaries | 1 | Complete |
+| Establish de facto shared-glossary standard | Std is req'd for sharing between glossaries | 1 | In progress, target post Portland |
+| Publish prominent glossaries in std format | Req'd for pilot testing | 2 | Not started |
+| Develop tools which use std glossaries | Req'd to attract uptake | 2 | Not started |
 
 * Template leads
 
