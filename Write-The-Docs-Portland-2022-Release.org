@@ -64,7 +64,7 @@ Please take a look at the section below for your WG and update it as follows:
 | Community Outreach | Design a questionnaire/survey to connect with potential contributors that attend WTD Portland  | 1 | In Progress |
 | Unconference | Plan an unconference session for WTD Portland | 1 | In Progress |
 | Community Outreach | Set up social media accounts and be active leading up to WTD Portland | 2 | In Progress |
-| Substance RFC | Continue drafting | 2 | In progress/Release After Portland |
+| Substance RFC | Continue drafting | 2 | In Progress/Release After Portland |
 | Structure RFC | Begin Drafting | 2 | Researching/Release After Portland |
 | Workflow RFC  | Begin Drafting | 2 | Planning/Release After Portland |
 | Governance RFC |Begin Drafting | 2 | Planning/Release After Portland |
