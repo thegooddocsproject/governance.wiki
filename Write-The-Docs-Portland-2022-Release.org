@@ -60,9 +60,15 @@ Please take a look at the section below for your WG and update it as follows:
 * Content Strategy
 
 | Goal | Description | Priority | Status |
-| Conduct User Research | Design a questionnaire/survey to gauge user wants. | | |
-| Outreach Program | Identify outlets/communities to initiate contact with. | | |
-| Create a Newsletter | Outline the contents of a newsletter, informed by User Research, and draft an initial copy to be distributed as indicated by the Outreach Program | | |
+| Core Strategy RFC | Open Core Strategy RFC  | 1 | Completed |
+| Community Outreach | Design a questionnaire/survey to connect with potential contributors that attend WTD Portland  | 1 | In Progress |
+| Unconference | Plan an unconference session for WTD Portland | 1 | In Progress |
+| Community Outreach | Set up social media accounts and be active leading up to WTD Portland | 2 | In Progress |
+| Substance RFC | Continue drafting | 2 | In progress/Release After Portland |
+| Structure RFC | Begin Drafting | 2 | Researching/Release After Portland |
+| Workflow RFC  | Begin Drafting | 2 | Planning/Release After Portland |
+| Governance RFC |Begin Drafting | 2 | Planning/Release After Portland |
+
 
 * Docs Advocacy & Education
 
