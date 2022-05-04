@@ -20,6 +20,7 @@ Please take a look at the section below for your WG and update it as follows:
 | Create co-chair role | We're going to experiment with having co-chairs | 1 | Complete |
 | Paired writing | Test out and develop paired writing models in working groups | 2 | Complete; EMEA-APAC and Community docs is using this model |
 | Release process and project management | See template lead updates | 1 | In progress |
+| *Stretch Goals* | | | |
 | Code of Conduct committee | CoC committee role expansion and training | 2 | In discussion; will defer until after Portland |
 | Define core user base | See Content Strategy | 1 | In progress |
 | Promotional Slide Deck | See Content Strategy | 2 | In progress |
@@ -28,6 +29,7 @@ Please take a look at the section below for your WG and update it as follows:
 
 | Goal | Description | Priority | Status |
 | Create a Docs Fact Pack | Powerpoint completed. Move to website post Portland. | 1 | Complete |
+| *Stretch Goals* | | | |
 | Establish "business case for docs" guide | | 2 | In progress; deliver post Portland |
 
 
@@ -49,6 +51,7 @@ Please take a look at the section below for your WG and update it as follows:
 | Goal | Description | Priority | Status |
 | Tutorial template | Merge in the final draft of the Tutorial template | 1 | Complete |
 | Git onboarding | Expand our Git training to the rest of the project | 2 | Nearly done |
+| *Stretch Goals* | | | |
 | Bug issue template | Merge in the final draft of the bug issue template | 2 | Blocked; won't make it in |
 | Changelog template | Begin drafting template | 3 | In progress |
 | Contributing guide template | Begin drafting template | 3 | In progress |
@@ -64,6 +67,7 @@ Please take a look at the section below for your WG and update it as follows:
 | Community Outreach | Design a questionnaire/survey to connect with potential contributors that attend WTD Portland  | 1 | In Progress |
 | Unconference | Plan an unconference session for WTD Portland | 1 | In Progress |
 | Community Outreach | Set up social media accounts and be active leading up to WTD Portland | 2 | In Progress |
+| *Stretch Goals* | | | |
 | Substance RFC | Continue drafting | 2 | In Progress/Release After Portland |
 | Structure RFC | Begin Drafting | 2 | Researching/Release After Portland |
 | Workflow RFC  | Begin Drafting | 2 | Planning/Release After Portland |
@@ -76,6 +80,7 @@ Please take a look at the section below for your WG and update it as follows:
 | Queue 5 posts by WTD Portland | Writing and editing enough ready-to-publish material to create the touchstones we need as we encourage people to write and edit for the blog | 1 | In progress |
 | Have blog template ready | Making sure the Hugo template for the blog is ready to handle the various styles, parameters, and situations we current anticipate and specified in [[https://github.com/thegooddocsproject/request-for-comment/blob/main/Accepted-RFCs/RFC-002-procope-blog.md][RFC-002]] | 1 | Done |
 | Begin publishing in two-week interval by May | Our goal for the first six months of the blog is to sustain biweekly publication. After a few months of sustained output, we can evaluate our rhythm. | 1 | Awaiting posts |
+| *Stretch Goals* | | | |
 | Set up social media outlets | Still need to set up, and will likely shift that to community management rather than keeping it in the scope of the blog/video group | 2 | Not focused on |
 | *Post-Portland Items* | /We'll be working on these concurrently or directly after the above items, but we're not pushing for them to be done in time for Portland/ | | |
 | Queue next 5 posts | We want to keep a queue going, to make sure we have content—but not to the point where our queue is too large and articles take months to publish | | |
@@ -91,6 +96,7 @@ Please take a look at the section below for your WG and update it as follows:
 
 | Goal | Description | Priority | Status |
 | Create a roadmap and website for shared-glossaries | See https://thegooddocsproject.dev/docs/glossaries | 1 | Complete |
+| *Stretch Goals* | | | |
 | Establish de facto shared-glossary standard | Std is req'd for sharing between glossaries | 1 | In progress, target post Portland |
 | Publish prominent glossaries in std format | Req'd for pilot testing | 2 | Not started |
 | Develop tools which use std glossaries | Req'd to attract uptake | 2 | Not started |
@@ -100,6 +106,7 @@ Please take a look at the section below for your WG and update it as follows:
 | Goal | Description | Priority | Status |
 | New issue template | Create an issue template we can use to build out the work for new templates | 1 | Nearly done |
 | Quickstart template | Merge in the final draft of the quickstart template | 1 | Complete |
+| *Stretch Goals* | | | |
 | How-to template | Create a template for how-to content type | 2 | In progress; will complete after Portland |
 | API reference template | Create a template for the reference section of API documentation | 1 | In progress; will complete after Portland |
 | Concept template | Create a template for concept/explanation content type | 3 | In progress; will complete after Portland |
