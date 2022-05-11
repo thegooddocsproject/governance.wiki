@@ -41,8 +41,8 @@ Please take a look at the section below for your WG and update it as follows:
 | Identify documentation needs and define information architecture| (Preliminary documentation plan)[https://github.com/thegooddocsproject/chronologue/blob/main/documentation_plan.md] | 3| Done |
 | Research doc tools setup | The documentation for Chronologue will live in the webite_hugo repository and use the Docsy theme. | 4 | Done | 
 | *Stretch Goals* | | | |
-| Build mock Chronologue tool | We'll build the mock tool once we have the high-fidelity prototype. Work will start probably after the Portland conference. |1 |Pending |
-| Research how to host the mock tool and serve data from API | We need to look into how we build the mock tool and host it so it is agnostic of Github. A potential setup could be next.js together with Netlify and Netlify functions for the API. |2 |Pending |
+| Build mock Chronologue tool | We'll build the mock tool once we have the high-fidelity prototype. Work will start probably after the Portland conference. We will focus on finishing the API and API documentation before we start this big task. |1 |Pending |
+| Research how to host the mock tool and serve data from API | We need to look into how we build the mock tool and host it so it is agnostic of Github. A potential setup could be next.js together with Netlify and Netlify functions for the API. |2 |In progress |
 |Create v1 of Chronologue documentation| PR: https://github.com/thegooddocsproject/website-hugo/pull/149 | 3| Pending|
 
 
