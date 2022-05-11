@@ -28,7 +28,7 @@ Please take a look at the section below for your WG and update it as follows:
 * Business Case
 
 | Goal | Description | Priority | Status |
-| Create a Docs Fact Pack | Powerpoint completed. Move to website post Portland. | 1 | Complete |
+| Create a [Docs Fact Pack](https://docs.google.com/presentation/d/1fZqNm7WH1hYgmjuq2lkltbfTZYDZeclpuaoLabjihJ8/edit) | Powerpoint completed. Move to website post Portland. | 1 | Complete |
 | *Stretch Goals* | | | |
 | Establish "business case for docs" guide | | 2 | In progress; deliver post Portland |
 
