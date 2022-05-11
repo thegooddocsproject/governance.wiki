@@ -37,8 +37,8 @@ Please take a look at the section below for your WG and update it as follows:
 
 | Goal | Description | Priority | Status |
 | Create MVP version of API | Ian wrote an MVP of the Chronologue API using JSON. Ian, Felicity, and I gathered some historic and future events that the mock tool will display. | 1 | Finished |
-| Design high-fidelity prototype | UX Team tests and iterates constantly. Our DoD is that we have something to show for, like an alpha version. Currently, the tool only exists in (Figma)[https://www.figma.com/file/lvaAChlbueycET2ws9ZquS/Chronologue?node-id=734%3A8874]. | 2 | Done |
-| Identify documentation needs and define information architecture| (Preliminary documentation plan)[https://github.com/thegooddocsproject/chronologue/blob/main/documentation_plan.md] | 3| Done |
+| Design high-fidelity prototype | UX Team tests and iterates constantly. Our DoD is that we have something to show for, like an alpha version. Currently, the tool only exists in [[Figma][https://www.figma.com/file/lvaAChlbueycET2ws9ZquS/Chronologue?node-id=734%3A8874]]. | 2 | Done |
+| Identify documentation needs and define information architecture| [[Preliminary documentation plan][https://github.com/thegooddocsproject/chronologue/blob/main/documentation_plan.md]] | 3| Done |
 | Research doc tools setup | The documentation for Chronologue will live in the webite_hugo repository and use the Docsy theme. | 4 | Done | 
 | *Stretch Goals* | | | |
 | Build mock Chronologue tool | We'll build the mock tool once we have the high-fidelity prototype. Work will start probably after the Portland conference. We will focus on finishing the API and API documentation before we start this big task. |1 |Pending |
