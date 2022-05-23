@@ -64,9 +64,9 @@ Please take a look at the section below for your WG and update it as follows:
 
 | Goal | Description | Priority | Status |
 | Core Strategy RFC | Open Core Strategy RFC  | 1 | Completed |
-| Community Outreach | Design a questionnaire/survey to connect with potential contributors that attend WTD Portland  | 1 | In Progress |
-| Unconference | Plan an unconference session for WTD Portland | 1 | In Progress |
-| Community Outreach | Set up social media accounts and be active leading up to WTD Portland | 2 | In Progress |
+| Community Outreach | Design a questionnaire/survey to connect with potential contributors that attend WTD Portland  | 1 | Completed |
+| Unconference | Plan an unconference session for WTD Portland | 1 | Completed |
+| Community Outreach | Set up social media accounts and be active leading up to WTD Portland | 2 | Completed |
 | *Stretch Goals* | | | |
 | Substance RFC | Continue drafting | 2 | In Progress/Release After Portland |
 | Structure RFC | Begin Drafting | 2 | Researching/Release After Portland |
